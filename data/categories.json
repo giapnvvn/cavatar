@@ -1,0 +1,64 @@
+{
+  "categories": [
+    {
+      "name": "Iconic Personal Avatar",
+      "cat": "profile-avatar",
+      "run": 117
+    },
+    {
+      "name": "Trendsetting Career",
+      "cat": "occupation",
+      "run": 120
+    },
+    {
+      "name": "Heritage Traditional Clothing",
+      "cat": "traditional-clothing",
+      "run": 145
+    },
+    {
+      "name": "Festive Celebration",
+      "cat": "holiday",
+      "run": 120
+    },
+    {
+      "name": " Blockbuster Cinematic Movie",
+      "cat": "movie",
+      "run": 118
+    },
+    {
+      "name": "Vibrant Destination",
+      "cat": "location",
+      "run": 129
+    },
+    {
+      "name": " Legendary Guardian Alliance",
+      "cat": "superhero",
+      "run": 126
+    },
+    {
+      "name": "Anime & Manga",
+      "cat": "anime-manga",
+      "run": 126
+    },
+    {
+      "name": "Work of Art",
+      "cat": "work-of-art",
+      "run": 109
+    },
+    {
+      "name": "Future World",
+      "cat": "future-world",
+      "run": 126
+    },
+    {
+      "name": "Like a Dream",
+      "cat": "dreamlike",
+      "run": 98
+    },
+    {
+      "name": "The Dark World",
+      "cat": "the-dark-world",
+      "run": 92
+    }
+  ]
+}

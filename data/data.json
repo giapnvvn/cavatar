@@ -1,0 +1,1933 @@
+{
+  "prompts": [
+    {
+      "name": "Tinder",
+      "prompt": "a cute tinder profile picture, with cozy background, cold palette, colorful and luminous, photography, super detail, stunning, beautiful, soft light, 8k",
+      "image": "/prompt-images/p1.png",
+      "cat": "profile-avatar",
+      "run": 56
+    },
+    {
+      "name": "Colorful Linkedin",
+      "prompt": "a cool linkedin profile picture, with colorful background, bright colors and luminous, photography, super detail, stunning, beautiful, soft light, 8k",
+      "image": "/prompt-images/p2.png",
+      "cat": "profile-avatar",
+      "run": 97
+    },
+    {
+      "name": "Monochromatic Linkedin",
+      "prompt": "a cool linkedin profile picture, with monochromatic background, formal clothes, photography, super detail, stunning, beautiful, soft light, 8k",
+      "image": "/prompt-images/p3.png",
+      "cat": "profile-avatar",
+      "run": 98
+    },
+    {
+      "name": "Business people",
+      "prompt": "business people, poirtrait, a professional resume profile picture, with minimalism background, cold palette, professional photography, super detail, stunning, beautiful, soft light, 8k",
+      "image": "/prompt-images/p4.png",
+      "cat": "profile-avatar",
+      "run": 76
+    },
+    {
+      "name": "College student",
+      "prompt": "college student, poirtrait, a professional resume profile picture, with minimalism background, cold palette, professional photography, super detail, stunning, beautiful, soft light, 8k",
+      "image": "/prompt-images/p5.png",
+      "cat": "profile-avatar",
+      "run": 123
+    },
+    {
+      "name": "Artistic Silhouette",
+      "prompt": "art people, designer, angle of elevation, poirtrait, a professional resume profile picture, with maximalism background, bright palette, professional photography, super detail, stunning, beautiful, soft light, 8k",
+      "image": "/prompt-images/p6.png",
+      "cat": "profile-avatar",
+      "run": 124
+    },
+    {
+      "name": "Classical Gentlemen",
+      "prompt": "Portrait of handsome man in suit and tophat, soft lighting, unreal engine, anime, steampunk, realistic facial proportions, clean shaven, mole to left of nose, short hair ",
+      "image": "/prompt-images/p10s.png",
+      "cat": "profile-avatar",
+      "run": 57
+    },
+    {
+      "name": "Studio Shot",
+      "prompt": "Beautiful person look like european mod photorealistic shot of half body, Shot on a Nikon Z9, cinematic lighting. --ar 4:7 --s 750 --c 40 --v 6.0",
+      "image": "/prompt-images/studioshot.png",
+      "cat": "profile-avatar",
+      "run": 89
+    },
+    {
+      "name": "Celebrity",
+      "prompt": "Pretty hairdresser afro model wearing luxury white and gold suit, very feminine, influencer, YouTuber, flawless makeup, long eyelashes, caramel brown skin, fashion model, long eyelashes, long luxurious straight black hair with baby hair edges, flawless, very realistic, photography, long wavy hair, nose piercing, large earrings, red lipstick --ar 9:16 --v 6.0 -",
+      "image": "/prompt-images/celebrity.png",
+      "cat": "profile-avatar",
+      "run": 103
+    },
+    {
+      "name": "Traveller",
+      "prompt": "traveller clothing, comfortable shoes, loose-fitting clothing, tourism, famous destination, heavy package, chest-up photo, half body, Shot on a Nikon Z9, cinematic lighting. --ar 4:7 --s 750 --c 40 --v 6.0",
+      "image": "/prompt-images/traveller.png",
+      "cat": "profile-avatar",
+      "run": 77
+    },
+    {
+      "name": "Youtuber",
+      "prompt": "gamer, Youtuber, hands holding gold play button, hoddie, colorful hair, computer and headphones, soft light, background as gaming room, sharp cut, perfect face, beauty, 8k",
+      "image": "/prompt-images/youtuber.png",
+      "cat": "profile-avatar",
+      "run": 65
+    },
+    {
+      "name": "Fashionista",
+      "prompt": "fashionista, high-end clothing, luxury assesories, luxury design, model, sharp cut, photorealistic, luxury furniture as background, perfect face, Shot on a Nikon Z9, cinematic lighting. soft light, photorealistic, 8k",
+      "image": "/prompt-images/fashionista.png",
+      "cat": "profile-avatar",
+      "run": 132
+    },
+    {
+      "name": "Rustic",
+      "prompt": "rustic, earthy, Natural lighting, Highly detailed, Trendy, vogue magazine style, by fashion illustrators megan hess and david downton, watercolor effect, Sharp focus.",
+      "image": "/prompt-images/rustic.png",
+      "cat": "profile-avatar",
+      "run": 80
+    },
+    {
+      "name": "KOLs",
+      "prompt": "portrait , front view full body , girl, dressed in a fully blank black t-shirt ,retro hair style , in background vintage props cassette vibes retro, cinematic, photo, fashion, vibrant",
+      "image": "/prompt-images/kols.png",
+      "cat": "profile-avatar",
+      "run": 112
+    },
+    {
+      "name": "Street Performance",
+      "prompt": " graffiti style young women blue eyes black hair highly detailed . street art, vibrant, urban, detailed, tag, mural , neon ambiance, abstract black oil, gear mecha, detailed acrylic, grunge, intricate complexity, rendered in unreal engine, photorealistic",
+      "image": "/prompt-images/street.png",
+      "cat": "profile-avatar",
+      "run": 75
+    },
+    {
+      "name": "Doctor",
+      "prompt": "Doctor avatar, white lab coat, stethoscope, approachable smile, professionalism, empathy, confidence, friendly demeanor, medical expertise, beautiful, stunning, medical symbol, hospital background, soft light, in front of camera, sharp cut, high details",
+      "image": "/prompt-images/p7.png",
+      "cat": "occupation",
+      "run": 119
+    },
+    {
+      "name": "Teacher",
+      "prompt": "Teacher avatar, glasses, formal clothes, chalkboard background, books, friendly smile, approachable, knowledge sharing, education, classroom setting, learning environment, enthusiastic, patient, guidance, expertise, beautiful, stunning, hyper details, sharp cut",
+      "image": "/prompt-images/p8.png",
+      "cat": "occupation",
+      "run": 123
+    },
+    {
+      "name": "Chef",
+      "prompt": "Chef costume, Chef working in a kitchen, Chef's hat, apron, utensils in hand, focused expression, culinary creativity, gourmet presentation, passion for food, kitchen ambiance, vegetables and meats on the table, cinematic light, yellow highlight, high details, 8k",
+      "image": "/prompt-images/p9.png",
+      "cat": "occupation",
+      "run": 116
+    },
+    {
+      "name": "Firefighter",
+      "prompt": "Firefighter's uniform, helmet, axe, confident stance, courage under pressure, dedication to safety, emergency response, teamwork, heroic presence., fire as background, cinematic light, yellow, red, charming",
+      "image": "/prompt-images/p10.png",
+      "cat": "occupation",
+      "run": 92
+    },
+    {
+      "name": "Engineer",
+      "prompt": "Engineer attire, hardhat, blueprint in hand, analytical gaze, problem-solving, innovation, technical proficiency, design thinking, futuristic background, blue highligh, rainny, futuristic city, neon, cinematic light, sharp lines ",
+      "image": "/prompt-images/p11.png",
+      "cat": "occupation",
+      "run": 117
+    },
+    {
+      "name": "Artist",
+      "prompt": "artist, artist costume, artist hat, Paint-stained smock, palette and brush, thoughtful expression, creative energy, imagination, artistic vision, colorful backdrop, expression of emotions, beautiful painting, oil painting, sharp cut, light, colorful highlight. ",
+      "image": "/prompt-images/p12.png",
+      "cat": "occupation",
+      "run": 127
+    },
+    {
+      "name": "Police",
+      "prompt": "Police uniform, badge, authoritative stance, vigilant gaze, commitment to justice, community safety, law enforcement, responsible demeanor, cityscape backdrop, formal, cinematic shot, sharp lines, htper detail, surrealism, realistic",
+      "image": "/prompt-images/p13.png",
+      "cat": "occupation",
+      "run": 139
+    },
+    {
+      "name": "Model",
+      "prompt": "A graceful model, model clothing, vibrant dance attire. elegant pose, dance studio, dynamic lighting, expressive eyes, a radiant smile, chest upward, sharp cut, beauty, perfect face, chest-up photo 8k",
+      "image": "/prompt-images/model.png",
+      "cat": "occupation",
+      "run": 69
+    },
+    {
+      "name": "Pilot",
+      "prompt": " pilot in a classic pilot uniform, black and white pilot uniform, confident posture, aviator sunglasses, friendly smile, background cockpit or an airplane, a blend of sky and clouds, soft light, sharp cut, beauty, 8k",
+      "image": "/prompt-images/pilot.png",
+      "cat": "occupation",
+      "run": 98
+    },
+    {
+      "name": "Bus Driver",
+      "prompt": "bus driver, well-maintained uniform, cap, warm smile, background with a bus, Approachable demeanor, soft light, epresssive eyes, realistic, detailed, perfect, beautiful face, 8k",
+      "image": "/prompt-images/busdriver.png",
+      "cat": "occupation",
+      "run": 79
+    },
+    {
+      "name": "Mechanic",
+      "prompt": "mechanic, mechanic in work attire, tools,  grease-stained apron., hands-on pose,  Background as a workshop or garage, lightning, highligh, sharp cut, beauty, detailed, perfect face",
+      "image": "/prompt-images/mechanic.png",
+      "cat": "occupation",
+      "run": 102
+    },
+    {
+      "name": "Officer",
+      "prompt": "business people, poirtrait, a professional resume profile picture, with minimalism background, cold palette, professional photography, super detail, stunning, beautiful, soft light, 8k",
+      "image": "/prompt-images/officer.png",
+      "cat": "occupation",
+      "run": 116
+    },
+    {
+      "name": "Scientist",
+      "prompt": "scientist, glasses, lab coat, blouse, Lab coat, scientific equipment, expressive eyes, curiosity, intellect laboratory setting, dedication to research, soft lighting, focus, sharp cut",
+      "image": "/prompt-images/scientist.png",
+      "cat": "occupation",
+      "run": 93
+    },
+    {
+      "name": "Journalist",
+      "prompt": "journalist, professional attire, notebook and pen, investigative gaze, inquisitive expression, newsroom background, journalism symbols, camera, microphone, beauty, sharp cut, 8k",
+      "image": "/prompt-images/journalist.png",
+      "cat": "occupation",
+      "run": 76
+    },
+    {
+      "name": "Astronaut",
+      "prompt": "astronaut, surreal dystopian alien stargate portal biopunk with precisionist anatomical lines, rain, utopic, inticrate detailed, elegant, grotesque, ultrasharp, deep field, rainbow, translucent, iridescent, accent lighting, brilliantly neon colors, pop art, impasto, palette knife, epic photographic cinematography --ar 16:9 --style raw",
+      "image": "/prompt-images/astronaut.png",
+      "cat": "occupation",
+      "run": 88
+    },
+    {
+      "name": "Easter",
+      "prompt": "easter, easter party background, easter clothing, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p14.png",
+      "cat": "holiday",
+      "run": 65
+    },
+    {
+      "name": "Christmas",
+      "prompt": "christmas, christmas clothing, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p15.png",
+      "cat": "holiday",
+      "run": 44
+    },
+    {
+      "name": "Halloween",
+      "prompt": "halloween, halloween clothing, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p16.png",
+      "cat": "holiday",
+      "run": 77
+    },
+    {
+      "name": "Hanami Festival",
+      "prompt": "hanami festival, japanese festival, cherry blossom, yukata, kimono, japanese traditional clothing, sharp cut, perfect face, soft light, 8k",
+      "image": "/prompt-images/hanami.png",
+      "cat": "holiday",
+      "run": 75
+    },
+    {
+      "name": "Oktoberfest",
+      "prompt": "Oktoberfest , Germany festival, Germany traditional clothing, holding beers, photorealistic, perfect face, beauty, 8k",
+      "image": "/prompt-images/beer.png",
+      "cat": "holiday",
+      "run": 99
+    },
+    {
+      "name": "Holi India",
+      "prompt": "Jackson Pollock style, Indian traditional clothing, indian,  Action painting, splatters and drips, chaotic energy, abstract expressionism, unconventional techniques, colorful, smooth, fine face, perfect face",
+      "image": "/prompt-images/holi.png",
+      "cat": "holiday",
+      "run": 70
+    },
+    {
+      "name": "Carnival of Rio de Janeiro",
+      "prompt": "Carnival of Rio de Janeiro, cosplay costume, colorful costume, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/carnival.png",
+      "cat": "holiday",
+      "run": 86
+    },
+    {
+      "name": "Diwali Festival",
+      "prompt": "Diwali, Indian Festival, sari, Indian traditional clothing, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/diwali.png",
+      "cat": "holiday",
+      "run": 95
+    },
+    {
+      "name": "Mardi Gras",
+      "prompt": "Mardi Gras, clown, mask, colorful costume, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/mardi.png",
+      "cat": "holiday",
+      "run": 72
+    },
+    {
+      "name": "Three Kings' Day",
+      "prompt": "Dia de los Reyes Magos, Three Kings' Day, festival, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/ria.png",
+      "cat": "holiday",
+      "run": 94
+    },
+    {
+      "name": "Eid al-Fitr",
+      "prompt": "Eid al-Fitr , festival, muslim countries, festival clothings, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/eid.png",
+      "cat": "holiday",
+      "run": 87
+    },
+    {
+      "name": "Midsummer",
+      "prompt": "Midsummer Festival , Juhannus, Scandinavian, Scandinavian costume, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/midsummer.png",
+      "cat": "holiday",
+      "run": 113
+    },
+    {
+      "name": "Dia de los Muertos",
+      "prompt": "Dia de los Muertos, The Day of the Dead, horror, skull, flower, colorful, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/mue.png",
+      "cat": "holiday",
+      "run": 80
+    },
+    {
+      "name": "Loy Krathong",
+      "prompt": "Loy Krathong, Thai festival, Thai traditional clothing, colorful, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/loy.png",
+      "cat": "holiday",
+      "run": 76
+    },
+    {
+      "name": "Feria de Abril",
+      "prompt": "Feria de Abril, Seville, Spain, half body, flower, festival, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/feria.png",
+      "cat": "holiday",
+      "run": 84
+    },
+    {
+      "name": "Europe",
+      "prompt": "Venice Carnival – Italy, Italian clothing, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p17.png",
+      "cat": "traditional-clothing",
+      "run": 57
+    },
+    {
+      "name": "India",
+      "prompt": "Sari, Festival of Colors, India, Indian clothing, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p18.png",
+      "cat": "traditional-clothing",
+      "run": 63
+    },
+    {
+      "name": "Japan",
+      "prompt": "kimono. Japanese traditional clothing, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p19.png",
+      "cat": "traditional-clothing",
+      "run": 48
+    },
+    {
+      "name": "Korea",
+      "prompt": "hanbok, Korean traditional clothing, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p20.png",
+      "cat": "traditional-clothing",
+      "run": 97
+    },
+    {
+      "name": "Spanish",
+      "prompt": "Pollera, Spanish traditional clothing, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p21.png",
+      "cat": "traditional-clothing",
+      "run": 59
+    },
+    {
+      "name": "Germany",
+      "prompt": "Pollera, Spanish traditional clothing, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p22.png",
+      "cat": "traditional-clothing",
+      "run": 94
+    },
+    {
+      "name": "Scotland",
+      "prompt": " Kilt, Scotland traditional clothing, caro skirt, by syd mead, cold color palette, muted colors, flower background, detailed, 8k",
+      "image": "/prompt-images/p23.png",
+      "cat": "traditional-clothing",
+      "run": 76
+    },
+    {
+      "name": "Bhutan",
+      "prompt": " Gho, Bhutan clothing, Bhutan traditional clothing, caro skirt, by syd mead, cold color palette, muted colors, flower background, detailed, 8k",
+      "image": "/prompt-images/p24.png",
+      "cat": "traditional-clothing",
+      "run": 85
+    },
+    {
+      "name": "Greek Goddess",
+      "prompt": "powerful mysterious sorceress, casting lightning magic, detailed clothing, digital painting, hyperrealistic, fantasy, Surrealist, full body, artstation, highly detailed, sharp focus, sci-fi, stunningly beautiful, dystopian, iridescent gold, cinematic lighting, dark",
+      "image": "/prompt-images/p25.png",
+      "cat": "traditional-clothing",
+      "run": 66
+    },
+    {
+      "name": "Ancient Egypt",
+      "prompt": "A baby wearing a fashionable colorful sweatshirt and trousers, whole body,trendy with y2k, smiling,dark clean background,Medium panorama shot Standard lens shot",
+      "image": "/prompt-images/p26.png",
+      "cat": "traditional-clothing",
+      "run": 53
+    },
+    {
+      "name": "Ancient Greek",
+      "prompt": "beautiful ancient greek noble reclining on a greek armchair and texture clothing, elegant greek palace textured background, chaos, intricate details, by Terese Nielsen, by Julek Heller, Canvas, Still-Life, Airbrush, Photoshoot, Product-View, Closeup-View, Exposure, Tonal Colors, Pantone,Uplift background, 8k",
+      "image": "/prompt-images/p27.png",
+      "cat": "traditional-clothing",
+      "run": 105
+    },
+    {
+      "name": "Ancient Rome",
+      "prompt": "beautiful ancient rome noble reclining on a roman armchair and textured clothing, elegant greek palace textured background, chaos, intricate details, by Terese Nielsen, by Julek Heller, Canvas, Still-Life, Airbrush, Photoshoot, Product-View, Closeup-View, Exposure, Tonal Colors, Pantone,Uplift background, 8k",
+      "image": "/prompt-images/p28.png",
+      "cat": "traditional-clothing",
+      "run": 119
+    },
+    {
+      "name": "A Chinese Emperor",
+      "prompt": "a chinese ancient emperor wearing hanfu, Realistic style, An elaborate ceremony taking place within the Forbidden City, showcasing royal traditions and cultural heritage. Intricate costumes, vibrant colors, and a sense of reverence define this highly detailed scene. hyperdetailed, 8k, hyperrealistic",
+      "image": "/prompt-images/p30.png",
+      "cat": "traditional-clothing",
+      "run": 139
+    },
+    {
+      "name": "Japanese Kimono ",
+      "prompt": "a noble during the Heian period, traditional kimono, stunning, beautiful, oil painting as background, beautiful moments. soft light, 3D, 8k",
+      "image": "/prompt-images/p31.png",
+      "cat": "traditional-clothing",
+      "run": 67
+    },
+    {
+      "name": "British Noble",
+      "prompt": "a painting of a British man in the forest in front of a castle at the sunset, it has warm colors, the man wear traditional clothing, the forest and castle is full of sunset's light, dramatic, epic, beauty, super detail, 8k",
+      "image": "/prompt-images/p32.png",
+      "cat": "traditional-clothing",
+      "run": 59
+    },
+    {
+      "name": "Harry Potter",
+      "prompt": "Wizard avatar, robes, wand, enchanted background, mystical aura, scar, glasses, lightning bolt, magical prowess, adventurous spirit, brave, Hogwarts-inspired, spellcasting, book of spells, mystical creatures, secret passages, quill and parchment, magical education, cinematic light, sharp cut, cinematic shot, beautiful, high detail face, beautiful face ",
+      "image": "/prompt-images/p33.png",
+      "cat": "movie",
+      "run": 78
+    },
+    {
+      "name": "Star War",
+      "prompt": "Jedi attire, Star War, cosmos, light swords, lightsaber, galactic background, wise expression, the Force, intergalactic heroism, epic battles, destiny, iconic characters, space adventure, neon, cinematic light, sharp cut, sharp lines, illustrated Perfect face, fine details, realistic shaded, fine-face",
+      "image": "/prompt-images/p34.png",
+      "cat": "movie",
+      "run": 62
+    },
+    {
+      "name": "Lord of the Rings",
+      "prompt": "Lord of the Rings, Elven attire, cloak, fine face, perfect face, mystical background, ancient scrolls, epic journey, mythical creatures, sword and shield, destiny's quest, Middle-earth ambiance, epic screen, epic light, cinematic light, Surreal, garden, filled with glowing plants, digital painting, high details, cinematic light, soft light, 8k",
+      "image": "/prompt-images/p35.png",
+      "cat": "movie",
+      "run": 59
+    },
+    {
+      "name": "Pirates of Caribbean",
+      "prompt": "Pirate outfit, tricorn hat, sea-faring backdrop, compass, treasure map, adventurous grin, swashbuckling spirit, cursed artifacts, high seas adventure, sea, pirate ship as background, cinematic light, movie shot, half light, fine tuning, fine face, hyper details, stunning, beatiful",
+      "image": "/prompt-images/p36.png",
+      "cat": "movie",
+      "run": 94
+    },
+    {
+      "name": "James Bond",
+      "prompt": "James Bond, 007, British Secret Service , Sleek suit, black suit, tuxedo, suave demeanor, luxury backdrop, gadgets, spy equipment, cunning strategy, international intrigue, licensed to thrill, mystery and action, movie shot, sharp cut, cinematic light, cinematic screenshot, fine tuning, fine face, beautiful",
+      "image": "/prompt-images/p37.png",
+      "cat": "movie",
+      "run": 58
+    },
+    {
+      "name": "Peaky Blinders",
+      "prompt": " 1920s British gangster, sharp suits, flat caps, dark and moody atmosphere, smoke-filled rooms, backstreet dealings, family loyalty, post-World War I, gritty urban environment, Tommy Shelby, organized crime, vintage aesthetics, movie live action, monochromatic, high details, 8k",
+      "image": "/prompt-images/p38.png",
+      "cat": "movie",
+      "run": 74
+    },
+    {
+      "name": "Avatar",
+      "prompt": "Avatar movie,  Lush alien world, bioluminescent flora, vibrant fauna, blue-skinned Na'vi, floating mountains, intricate tribal designs, mystical connection to nature, James Cameron's visionary, Pandora, epic landscapes, breathtaking visuals, futuristic technology, environmental themes, high details, sharp cut, beautiful, Pandora planet as background, 8k",
+      "image": "/prompt-images/p39.png",
+      "cat": "movie",
+      "run": 75
+    },
+    {
+      "name": "Film Noir",
+      "prompt": "Shadowy intrigue, black and white cinematography, trench coats, fedoras, rainy streets, femme fatales, moody lighting, cigarette smoke, private detectives, moral ambiguity, crime and deception, gritty urban settings, hardboiled dialogue.",
+      "image": "/prompt-images/p40.png",
+      "cat": "movie",
+      "run": 40
+    },
+    {
+      "name": "Barbie",
+      "prompt": "a women wearing a Sugarpussclothing Pink Cowgirl Set, Barbie pink clothes, vibrant pink color, pink plastic jewelry, pink plastic Barbie house as background, highly detailed scene, hyper detailed, 8k, hyper realistic ",
+      "image": "/prompt-images/p41.png",
+      "cat": "movie",
+      "run": 89
+    },
+    {
+      "name": "Oppenheimer",
+      "prompt": " Robert Oppenheimer, 50s scientist, Father of the Atomic Bomb, Photo-realistic, Scientist, Nuclear explosion as background, 50s photo style, digital painting, hyperrealistic, fantasy, sharp focus, sci-fi, stunningly beautiful, dystopian, cinematic lighting, dark, smooth, fine face, fine cut, sharp cut, muted color, 64k, super HD ",
+      "image": "/prompt-images/p42.png",
+      "cat": "movie",
+      "run": 82
+    },
+    {
+      "name": "Blade Runner",
+      "prompt": "Blade Runner, cyber punk, neon, dynamic light, movie scene,  muted colors, detailed, 8k",
+      "image": "/prompt-images/blade.png",
+      "cat": "movie",
+      "run": 90
+    },
+    {
+      "name": "The Matrix",
+      "prompt": "The Matrix, The Matrix movie, sunglasses, black coat, black suit, rainny falling city as background, muted color, detailed, 8k",
+      "image": "/prompt-images/matrix.png",
+      "cat": "movie",
+      "run": 87
+    },
+    {
+      "name": "Mad Max",
+      "prompt": "Mad Max, Mad Max movie, driving car on deserts,  adorned in makeshift and weather-beaten clothing, ramshackle vehicles, muted color, detailed, 8k",
+      "image": "/prompt-images/mad.png",
+      "cat": "movie",
+      "run": 75
+    },
+    {
+      "name": "Star Trek",
+      "prompt": "star trek, Enterprise ship, Enterprise yellow iconic uniform, muted color, detailed, 8k",
+      "image": "/prompt-images/star.png",
+      "cat": "movie",
+      "run": 98
+    },
+    {
+      "name": "Inception",
+      "prompt": "Inception movie, falling dream, black suit, falling city, sharp cut, muted color, 8k",
+      "image": "/prompt-images/inception.png",
+      "cat": "movie",
+      "run": 76
+    },
+    {
+      "name": "New York",
+      "prompt": "new york, tower, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p43.png",
+      "cat": "location",
+      "run": 95
+    },
+    {
+      "name": "Time Square",
+      "prompt": "time square, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p44.png",
+      "cat": "location",
+      "run": 104
+    },
+    {
+      "name": "Eiffel Tower",
+      "prompt": "eiffel,  eiffel tower, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p45.png",
+      "cat": "location",
+      "run": 80
+    },
+    {
+      "name": "Taj Mahal",
+      "prompt": "Taj Mahal, sari, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p46.png",
+      "cat": "location",
+      "run": 78
+    },
+    {
+      "name": "Mountain",
+      "prompt": "Mountain background, tourist, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p47.png",
+      "cat": "location",
+      "run": 84
+    },
+    {
+      "name": "Statue of Liberty",
+      "prompt": "Statue of Liberty, New York background, tourist, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p48.png",
+      "cat": "location",
+      "run": 93
+    },
+    {
+      "name": "Hollywood",
+      "prompt": "Hollywood sign, Los Angeles, California background, tourist, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p49.png",
+      "cat": "location",
+      "run": 96
+    },
+    {
+      "name": "Pyramid of Giza",
+      "prompt": "sphinx statue, pyramid background, tourist, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/p50.png",
+      "cat": "location",
+      "run": 89
+    },
+    {
+      "name": "Venice",
+      "prompt": "Carnival of Venice, Venice background, Italian traditional costume, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/venice.png",
+      "cat": "location",
+      "run": 74
+    },
+    {
+      "name": "Wat Traimit",
+      "prompt": "Wat Traimit, Thai golden temple, Thai traditional clothing, colorful, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/wat.png",
+      "cat": "location",
+      "run": 88
+    },
+    {
+      "name": "Hanging Garden of Babylon",
+      "prompt": "Hanging Gardens of Babylon as background, tourism, perfect face, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/babylon.png",
+      "cat": "location",
+      "run": 70
+    },
+    {
+      "name": "Machu Picchu",
+      "prompt": "Machu Picchu, ancient city, Peru, tourist, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/machu.png",
+      "cat": "location",
+      "run": 95
+    },
+    {
+      "name": "The Serengeti",
+      "prompt": "The Serengeti as background, Tanzania, tourist, half body, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/tanza.png",
+      "cat": "location",
+      "run": 56
+    },
+    {
+      "name": "Angkor Wat",
+      "prompt": "Angkor Wat, Cambodian,  tourist, half body, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/angkor.png",
+      "cat": "location",
+      "run": 74
+    },
+    {
+      "name": "Rome Italy",
+      "prompt": "Colosseum, Rome, Italy, tourist, half body, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/Colosseum.png",
+      "cat": "location",
+      "run": 50
+    },
+    {
+      "name": "Superhero",
+      "prompt": "superhero, Masterpiece, Studio Quality, 6k , toa, toaair, 1boy, glowing, axe, mecha, science_fiction, solo, weapon, jungle , neon background, nature, outdoors, solo, weapon, dynamic lighting, detailed shading, digital texture painting",
+      "image": "/prompt-images/p51.png",
+      "cat": "superhero",
+      "run": 113
+    },
+    {
+      "name": "Captain America",
+      "prompt": "Captain America style, patriotism, strength, honor, red, white, blue, star-spangled shield, heroic stance, determination, courage, bold lines, dynamic composition, vibrant colors, comic book art, realism, timeless appeal, high details",
+      "image": "/prompt-images/p52.png",
+      "cat": "superhero",
+      "run": 87
+    },
+    {
+      "name": "Captain Marvel",
+      "prompt": "Captain Marvel style, cosmic power, confidence, determination, red, blue, gold, interstellar, strength, resilience, sharp lines, celestial motifs, radiant effects, modern sleekness, retro charm, empowering, aspirational.",
+      "image": "/prompt-images/p53.png",
+      "cat": "superhero",
+      "run": 67
+    },
+    {
+      "name": "Hawkeye",
+      "prompt": "Hawkeye style, precision, accuracy, archery, skilled marksman, focused gaze, cool demeanor, urban environment, bow and arrows, neutral tones, tactical stance, determined expression, sharp lines, urban grit, versatile weaponry.",
+      "image": "/prompt-images/p54.png",
+      "cat": "superhero",
+      "run": 82
+    },
+    {
+      "name": "Loki",
+      "prompt": "Loki, Marvel character, Marvel Style, Mischief, cunning, elegance, green and gold, regal attire, enigmatic smile, illusions, dynamic poses, complex motives, ever-shifting allegiances, charismatic, trickster, god of mischief, shape-shifting.",
+      "image": "/prompt-images/prompt55.png",
+      "cat": "superhero",
+      "run": 96
+    },
+    {
+      "name": "Thor",
+      "prompt": "Thor, Marvel character, Norse mythology, thunderous power, Mjolnir, red cape, heroic stance, lightning effects, noble determination, warrior of Asgard, protector of realms, thunder god, worthy, hammer-wielding, Asgardian prince.",
+      "image": "/prompt-images/p56.png",
+      "cat": "superhero",
+      "run": 110
+    },
+    {
+      "name": "Scarlet Witch",
+      "prompt": "Scarlet witch, Marvel character, Reality manipulation, chaos magic, scarlet hues, intense gaze, floating objects, mystic energy, emotional depth, ethereal aura, hex spells, powerful sorceress, Wanda Maximoff, mind control, reality-warping, cinematic light, live action",
+      "image": "/prompt-images/p57.png",
+      "cat": "superhero",
+      "run": 88
+    },
+    {
+      "name": "Black Widow",
+      "prompt": "Black Widow, Marvel character, Marvel movie, Espionage, martial arts, sleek black suit, widow's bite, confident pose, urban backdrop, fierce determination, skilled assassin, covert operations, resourceful, Avenger, Natasha Romanoff, red in ledger, acrobatic, cinematic light, stunning, beautiful, 8k",
+      "image": "/prompt-images/p58.png",
+      "cat": "superhero",
+      "run": 74
+    },
+    {
+      "name": "Doctor Strange",
+      "prompt": "Mystical arts, ancient sorcery, magical symbols, red cloak, intricate gestures, otherworldly realms, Eye of Agamotto, Stephen Strange, master of the mystic arts, time manipulation, powerful mysterious sorceress, casting lightning magic, detailed clothing, sharp cut, movie shot",
+      "image": "/prompt-images/p59.png",
+      "cat": "superhero",
+      "run": 81
+    },
+    {
+      "name": "Hulk",
+      "prompt": "Hulk, green body, Unstoppable power, green skin, massive physique, torn clothing, angry expression, superhuman strength, gamma radiation, Bruce Banner, raging beast, incredible anger, massive, big body",
+      "image": "/prompt-images/p60.png",
+      "cat": "superhero",
+      "run": 77
+    },
+    {
+      "name": "Batman",
+      "prompt": "Batman uniform, man, iconic, bat emblem, cowl, cape, utility belt, vigilance, action-ready, urban rooftop, dark alley, dramatic, superhero, Gotham City, determined, mysterious, justice, crime-fighter, soft light, dark, cinematic light, high details",
+      "image": "/prompt-images/p61.png",
+      "cat": "superhero",
+      "run": 86
+    },
+    {
+      "name": "The Flash",
+      "prompt": "Scarlet Speedster, lightning trail, Central City, Barry Allen, time travel, crimson suit, lightning bolt emblem, super speed, motion effects, Central City streets, lightning storm backdrop, cosmic treadmill, perfect line, smooth, perfect face, cinematic shot, 64K, details",
+      "image": "/prompt-images/p62.png",
+      "cat": "superhero",
+      "run": 93
+    },
+    {
+      "name": "Aquaman",
+      "prompt": "Aquaman, King of Atlantis, underwater kingdom, telepathy, sea creatures, Trident of Neptune, aquatic armor, trident, underwater backdrop, marine life, Atlantis cityscape, underwater ruins, shimmering ocean depths, sharp cut, sharp line, super realistic, cinematic shot, hyper details, mega HD, 64k",
+      "image": "/prompt-images/p63.png",
+      "cat": "superhero",
+      "run": 79
+    },
+    {
+      "name": "Superman",
+      "prompt": "Superman, red and blue suit, cape, confident stance, Kryptonian heritage, S-shield, flying pose, invulnerability, American way, Metropolis skyline, Daily Planet building, smooth, fine face, realistic, hyper details",
+      "image": "/prompt-images/p64.png",
+      "cat": "superhero",
+      "run": 121
+    },
+    {
+      "name": "Wonder Woman",
+      "prompt": "Wonder Woman Dress up, Delicate Smooth female, bust Portrait, Asian actress face, super Clear facial details, elegant, realistic: 1, Perspective, highly detailed, digital painting, art station, concept art, Smooth, Sharp focus, illustration, 8k",
+      "image": "/prompt-images/p65.png",
+      "cat": "superhero",
+      "run": 99
+    },
+    {
+      "name": "Anime Girl",
+      "prompt": "cute girl, crop-top, blond hair, black glasses, stretching, with background by greg rutkowski makoto shinkai kyoto animation key art feminine mid shot",
+      "image": "/prompt-images/p66.png",
+      "cat": "anime-manga",
+      "run": 135
+    },
+    {
+      "name": "Dark Princess",
+      "prompt": "dark horror fantasy, “beautiful princess with full lips”, jewelry, black colors, pink highlights, 80s & 90s anime style, Ghibli old Japanese anime, castlevania anime style,",
+      "image": "/prompt-images/p67.png",
+      "cat": "anime-manga",
+      "run": 107
+    },
+    {
+      "name": "Horror Vampire",
+      "prompt": "dark horror fantasy, “handsome vampire rhysand”, black colors, black highlights, 80s & 90s anime style, Ghibli old Japanese anime, still shot from tv show, 8k",
+      "image": "/prompt-images/p68.png",
+      "cat": "anime-manga",
+      "run": 85
+    },
+    {
+      "name": "Vintage Anime",
+      "prompt": "Boy facing right in the style of 90’s vintage anime,black coat, surrealism, akira style, detailed line art, fine details, inside a 7/11 convenience store, drink aisle, neon, white background",
+      "image": "/prompt-images/p69.png",
+      "cat": "anime-manga",
+      "run": 74
+    },
+    {
+      "name": "Acrane VI",
+      "prompt": " diablo 4 queen, morgana, jaina proudmoore, portrait of a female mage, arcane vi, closeup portrait of an mage, beautiful female sorceress, Margot robbie, beautiful female wizard, female mage,  liliana vess, female mage!, beautiful celestial mage, portrait of female sorcerer, beautiful female assassin --iw 2 --stylize 200 --ar 55:74 --niji 5",
+      "image": "/prompt-images/p70.png",
+      "cat": "anime-manga",
+      "run": 83
+    },
+    {
+      "name": "Final Fantasy",
+      "prompt": "Warrior, Golden Armor, Final Fantasy Character, Final Fantasy Game, Fantasy game dungeon battle, DND characters, hyperrealism, hyper realistic, stunning, hyper detailed --v 5.2",
+      "image": "/prompt-images/p71.png",
+      "cat": "anime-manga",
+      "run": 96
+    },
+    {
+      "name": "Pixel Character",
+      "prompt": " pixelated character, developer working on computer, pixelated face, fine face, beautiful, RPG character, 8bit, pixelated background, colorful background, high detail, pixel, surrealism, pixel art by Aleksandra Jovanic --v 5",
+      "image": "/prompt-images/p72.png",
+      "cat": "anime-manga",
+      "run": 88
+    },
+    {
+      "name": "Vector Style",
+      "prompt": "an avatar picture, vector style, stylized, a portrait of a person, brown hair, brown eyes, dark green flannel shirt, forest background ",
+      "image": "/prompt-images/p1s.png",
+      "cat": "anime-manga",
+      "run": 83
+    },
+    {
+      "name": "Makoto Shinkai",
+      "prompt": "colorful, Businessperson in need, Makoto Shinkai style, Businessperson in need, perfect face, hyper detailed, hyperrealistic, beauty, 8k",
+      "image": "/prompt-images/p9s.png",
+      "cat": "anime-manga",
+      "run": 67
+    },
+    {
+      "name": "Solider",
+      "prompt": " arcane, magical girl, full body, sword, pistol, hyper detailed, hyper detail, 4k",
+      "image": "/prompt-images/p19s.png",
+      "cat": "anime-manga",
+      "run": 73
+    },
+    {
+      "name": "Elf of Forest",
+      "prompt": "elf, elf ears, perfect face, beauty, forest background, magic light, soft light, hyperdetailed intricate elven warrior, forest, godrays, 4k, hyperdetailed",
+      "image": "/prompt-images/p13s.png",
+      "cat": "anime-manga",
+      "run": 60
+    },
+    {
+      "name": "Great Pilgrim",
+      "prompt": "close up, Cosplay of a blonde girl for the main character of the game Assassins Creed in hood , Nikon D750, 32k, Megapixel, HDR, Leica 50mm lens, Kodak Portra 800 film",
+      "image": "/prompt-images/pilgrim.png",
+      "cat": "anime-manga",
+      "run": 79
+    },
+    {
+      "name": "Dragon Girl",
+      "prompt": "Red dragon girl with amulets on her horns and a magic stone in her forehead, dragon knight clothing, dragon rider, on fire, realistic, high quality, 8k ",
+      "image": "/prompt-images/p12s.png",
+      "cat": "anime-manga",
+      "run": 77
+    },
+    {
+      "name": "Dragon Ball",
+      "prompt": "Dragonball , fighting pose , orage cloth, Dragon ball style anime fighting pose enegy ball,  style of laurie greasley, studio ghibli, akira toriyama, james gilleard, genshin impact, trending pixiv fanbox, acrylic palette knife, 4k, vibrant colors, devinart, trending on artstation, low details",
+      "image": "/prompt-images/dragon.png",
+      "cat": "anime-manga",
+      "run": 80
+    },
+    {
+      "name": "Soccer Player",
+      "prompt": "Photo of fusion of a Soccer PLAYER, style of laurie greasley, studio ghibli, akira toriyama, james gilleard, genshin impact, trending pixiv fanbox, acrylic palette knife, 4k, vibrant colors, devinart, trending on artstation, low details",
+      "image": "/prompt-images/soccer.png",
+      "cat": "anime-manga",
+      "run": 83
+    },
+    {
+      "name": "Pearl Earring Girl",
+      "prompt": "Pearl Earring Girl painting styles, a young woman in a dark shallow space, an intimate setting that draws the viewer's attention exclusively on her. She wears a blue and gold turban, the titular pearl earring, and a gold jacket with a visible white collar beneath, oil painting drawn by the Dutch painter Johannes Vermeer in the 17th century, soft light, high details",
+      "image": "/prompt-images/p73.png",
+      "cat": "work-of-art",
+      "run": 117
+    },
+    {
+      "name": "Monalisa",
+      "prompt": "Mona Lisa style, enigmatic charm, serene, mysterious expression, delicate brushwork, soft transitions, harmonious color palette, engaging gaze, half-smile, technological elements, Monalisa painting, Leonardo da Vinci painting, hyper details, oil painting, 8k",
+      "image": "/prompt-images/p74.png",
+      "cat": "work-of-art",
+      "run": 109
+    },
+    {
+      "name": "Art Decor",
+      "prompt": " Glamorous 1920s and 1930s aesthetic, geometric shapes, bold lines, metallic accents, opulent elegance, sleek and streamlined design, jazz age influence, luxury and sophistication, Great Gatsby era, symmetrical patterns, vintage allure.",
+      "image": "/prompt-images/p75.png",
+      "cat": "work-of-art",
+      "run": 90
+    },
+    {
+      "name": "Van Gogh",
+      "prompt": "Van Gogh art, drawn by Van Gogh, Bold brushwork, swirling textures, vibrant colors, impasto technique, expressive lines, starry night, sunflowers, post-impressionism, oil painting, high details",
+      "image": "/prompt-images/p76.png",
+      "cat": "work-of-art",
+      "run": 98
+    },
+    {
+      "name": "Monet",
+      "prompt": "20s costume, Monet styles, Claude Monet, art by Claude Monet, Soft brushstrokes, light and color play, outdoor scenes, water lilies, haystacks, impressionism, natural lighting, flower and water, hyper details, painting, oil painting",
+      "image": "/prompt-images/p77.png",
+      "cat": "work-of-art",
+      "run": 95
+    },
+    {
+      "name": "Picasso",
+      "prompt": "Art by Picasso, oil painting, Cubist abstraction, fragmented forms, geometric shapes, multiple perspectives, blue period, African influences, distorted figures, modern art, colorful. ",
+      "image": "/prompt-images/p78.png",
+      "cat": "work-of-art",
+      "run": 77
+    },
+    {
+      "name": "Leonardo da Vinci",
+      "prompt": "Leonardo da Vinci art, by Leonardo da Vinci, Realistic anatomy, sfumato technique, detailed precision, subtle shading, Renaissance art, The Last Supper, scientific sketches, oil painting, soft light, details",
+      "image": "/prompt-images/p79.png",
+      "cat": "work-of-art",
+      "run": 84
+    },
+    {
+      "name": "Frida Kahlo",
+      "prompt": "Frida Kahlo style, art by Frida Kahlo, Self-portraits, vibrant colors, surreal elements, flower, soft light,  personal symbolism, Mexican culture, fine detail, painting.",
+      "image": "/prompt-images/p80.png",
+      "cat": "work-of-art",
+      "run": 67
+    },
+    {
+      "name": "The Scream",
+      "prompt": "Edvard Munch art, Symbolism, emotional intensity, haunting imagery, The Scream, psychological themes,  graphic art—consisting of etchings, drypoints, lithographs, and woodcuts",
+      "image": "/prompt-images/p81.png",
+      "cat": "work-of-art",
+      "run": 75
+    },
+    {
+      "name": "Rembrandt van Rijn style",
+      "prompt": "Rembrandt van Rijn style, Chiaroscuro, dramatic lighting, realistic portraiture, Baroque art, chiaroscuro, the theatrical employment of light and shadow, muted color, painting",
+      "image": "/prompt-images/p82.png",
+      "cat": "work-of-art",
+      "run": 86
+    },
+    {
+      "name": "Jackson Pollock",
+      "prompt": "Jackson Pollock style, Action painting, splatters and drips, chaotic energy, abstract expressionism, unconventional techniques, colorful, smooth, fine face, perfect face",
+      "image": "/prompt-images/p83.png",
+      "cat": "work-of-art",
+      "run": 95
+    },
+    {
+      "name": " Bride in the English countryside",
+      "prompt": "bride wearing white wedding dress, 20s costume, Emily of New Moon style, countryside, old age, vintage futuristic boombox on shattered grass, dead flowers in the Tokyo comic grunge style, soft light, sharp cut, sharp focus, oil painting, high detail, 8k ",
+      "image": "/prompt-images/p84.png",
+      "cat": "work-of-art",
+      "run": 102
+    },
+    {
+      "name": "Groom in the English countryside",
+      "prompt": "groom, 20s costume, Emily of New Moon style, countryside, old age, vintage futuristic boombox on shattered grass, dead flowers in the Tokyo comic grunge style, soft light, sharp cut, sharp focus, oil painting, high detail, 8k ",
+      "image": "/prompt-images/p85.png",
+      "cat": "work-of-art",
+      "run": 88
+    },
+    {
+      "name": "Oil Paint",
+      "prompt": "the young model posing at a desk, in the style of hannah yata, george stefanescu, michael malm, timeless beauty, webcam, snapshot aesthetic, dark brown and sky-blue --ar 123:128 - ",
+      "image": "/prompt-images/p4s.png",
+      "cat": "work-of-art",
+      "run": 99
+    },
+    {
+      "name": "James Jean",
+      "prompt": "painting in the style of James Jean of a round faced person made of plants and flowers emerging from a large plant. Cool palette with warm highlights. Dynamic composition. ",
+      "image": "/prompt-images/jamesjean.png",
+      "cat": "work-of-art",
+      "run": 70
+    },
+    {
+      "name": "Failing World",
+      "prompt": "standing Sheen Holographic Futuristic sci-fi fashion cyberpunk, (neotokyo), synthwave, (aesthetics), futuristic, bladerunner movie scene by ismail inceoglu dragan bibin hans thoma greg rutkowski Alexandros Pyromallis Nekro Rene Margitte illustrated Perfect face, fine details, realistic shaded, fine-face",
+      "image": "/prompt-images/p86.png",
+      "cat": "future-world",
+      "run": 101
+    },
+    {
+      "name": "Rainy City",
+      "prompt": "Storm Rain movie Jacket coat, Futuristic sci-fi fashion, royal attire by ismail inceoglu dragan bibin hans thoma greg rutkowski Alexandros Pyromallis Nekro Rene Margitte illustrated Perfect face, sharp chine, fine details, realistic shaded, fine-face, pretty face cyberpunk, neotokyo, synthwave, aesthetics, futuristic, low-emission-neon, bladerunner movie scene",
+      "image": "/prompt-images/p87.png",
+      "cat": "future-world",
+      "run": 82
+    },
+    {
+      "name": "Cyberpunk Girl",
+      "prompt": "beautiful pale cyberpunk female with heavy black eyeliner, blue eyes, shaved side haircut, hyper detail, cinematic lighting, magic neon, dark red city --ar 9:16 --testp --upbeta",
+      "image": "/prompt-images/p88.png",
+      "cat": "future-world",
+      "run": 90
+    },
+    {
+      "name": "Steampunk Style",
+      "prompt": "A young beautiful androgynous people smirking, long-haired white-haired, wearing a black trenchcoat with brown embroidery, on a steampunk airship’s deck. Steampunk medieval fantasy. Polaroid 3200dpi scan medium format film Portra 800 –v 4 –ar 3:2",
+      "image": "/prompt-images/p89.png",
+      "cat": "future-world",
+      "run": 115
+    },
+    {
+      "name": "Older version",
+      "prompt": "old people, a older version of myself in next few decades, modern clothes, full color, super realistic studio shot, professional photography portrait shot, soft light, beautiful, super details, 8k",
+      "image": "/prompt-images/p90.png",
+      "cat": "future-world",
+      "run": 93
+    },
+    {
+      "name": "Younger version",
+      "prompt": "baby face, young people, a younger version of myself, modern clothes, full color, super realistic studio shot, professional photography portrait shot, soft light, beautiful, super details, 8k",
+      "image": "/prompt-images/p91.png",
+      "cat": "future-world",
+      "run": 84
+    },
+    {
+      "name": "Robot Girl",
+      "prompt": "(masterpiece:1.4, best quality), (intricate details), unity 8k wallpaper, ultra detailed, intricate details, super complex details,  girl, (perfect detailed face, detailed eyes, white dress), BREAK robot, (giant mecha, red and black armor, blue eyes), starry sky, skyline, Mecha",
+      "image": "/prompt-images/p92.png",
+      "cat": "future-world",
+      "run": 79
+    },
+    {
+      "name": "Man Cyborg",
+      "prompt": "Man cyborg,style of Laurie Greasley, Curly perm with shiny black hair,studio ghibli, akira toriyama, james gilleard, genshin impact, trending pixiv fanbox, acrylic palette knife, 4k, vibrant colors, devinart, trending on artstation, low details",
+      "image": "/prompt-images/p93.png",
+      "cat": "future-world",
+      "run": 133
+    },
+    {
+      "name": "Voyager",
+      "prompt": " clothing, with a damp and steamy highly detailed spaceship corridor in the background, sci-fi, flickering halogen lamps, muted colors, high dynamic range, aggressive pose, sultry, perfect face, detailed face, perfect body, alien tattoos, smudge, oil greased skin, complex details, highly detailed body, highly detailed skin, highly detailed face, reflective textures, wet skin, dripping water, The Alien film franchise, photorealistic, masterpiece, hyperrealism, analog style, 8K UHD, RAW, octan render, concept art, professionally color graded, muted LUT, HR Giger, Hans Ruedi Giger, by Aaron Horkey and Jeremy Mann",
+      "image": "/prompt-images/p94.png",
+      "cat": "future-world",
+      "run": 97
+    },
+    {
+      "name": "Idolmaster",
+      "prompt": "masterpiece, best quality, 1girl, cowboy shot, long hair, hair ornament, idol clothes, pink dress, bare shoulders, sleeveless, wrist cuffs, detached sleeves, idol master, earrings, black choker, concert background, fine face, perfect face, sharp cut, hyper details, HD, 64K,",
+      "image": "/prompt-images/p95.png",
+      "cat": "future-world",
+      "run": 72
+    },
+    {
+      "name": " Brandon Woelfel",
+      "prompt": "by Brandon Woelfel ,((Acid colors dust particles, 64K, expressive brush strokes, deep yellow explosions, cosmic energy)), (a cyberpunk armored boy), Thriftcore, Surgeon, highly detailed, Swirling Zinc, full of color, RTX, 4K., Dusty, appearance, details, detailed, intricated",
+      "image": "/prompt-images/p96.png",
+      "cat": "future-world",
+      "run": 83
+    },
+    {
+      "name": "Future era",
+      "prompt": "wearing a dark blue clothing, standing, vr glasses , modern luxury, future modern wearing, cinematography, cinematic lighting, neon light background, super detailed, dynamic composition, 8k",
+      "image": "/prompt-images/p97.png",
+      "cat": "future-world",
+      "run": 123
+    },
+    {
+      "name": "Punk Goddness",
+      "prompt": "Masterpiece, Best Quality, Watercolor and pencil, digital painting, a ((gorgeous)) punk goddess with ((pink)) hair adorned with stars, ((gold)) futuristic fashion, Sabrina Rose, finely detailed, soft dynamic lighting, by Mario Testino, by Agnes Cecile, by artgerm, by Carne Griffiths, ((white background)), minimalism",
+      "image": "/prompt-images/p98.png",
+      "cat": "future-world",
+      "run": 112
+    },
+    {
+      "name": "Future fantasy",
+      "prompt": "Cyberpunk, technology, girl, future fantasy, tattoo, 8k, high quality, bionics, cg art",
+      "image": "/prompt-images/p99.png",
+      "cat": "future-world",
+      "run": 90
+    },
+    {
+      "name": "Dystopian",
+      "prompt": "Photo of a female soldier in post-apocalyptic setting, dystopian era, cinematic shot, dramatic lighting, cinematic noise, movie-like photography, prominent shadows",
+      "image": "/prompt-images/p100.png",
+      "cat": "future-world",
+      "run": 85
+    },
+    {
+      "name": "Saxaphone player",
+      "prompt": "Drawn by albrecht Durer, Ultra Detail, LSD, DMT, Style : Leonardo Da Vinci Sketch, Mechanical Drawing, young saxaphone player cyberpunk, headband, futuristic braids, sunglasses",
+      "image": "/prompt-images/p101.png",
+      "cat": "dreamlike",
+      "run": 69
+    },
+    {
+      "name": "Musician ",
+      "prompt": "5 layer painted surreal dystopian cyberpunk alien saxaphone player biopunk with precisionist anatomical lines, rain, utopic, inticrate detailed, elegant, grotesque, ultrasharp, deep field, rainbow, translucent, iridescent, accent lighting, brilliantly neon colors, pop art, impasto, palette knife, epic photographic cinematography --ar 16:9 --style raw",
+      "image": "/prompt-images/p102.png",
+      "cat": "dreamlike",
+      "run": 81
+    },
+    {
+      "name": "Martin Asin",
+      "prompt": "an painting on the canvas of a person in colorful tones, in the style of martin ansin, cracked, serene faces, dimitry roulland, blends elements of surrealism, abstract expressionism, and pop art, vibrant colors, bold brushstrokes, and intricate details, highly expressive and emotive, paint dripping technique, gorgeous colors, geometric --ar 117:146 --s 750 --v 5.2, ",
+      "image": "/prompt-images/p103.png",
+      "cat": "dreamlike",
+      "run": 109
+    },
+    {
+      "name": "Dynamic Angel",
+      "prompt": "official art, unity 8k wallpaper, ultra detailed, beautiful and aesthetic, masterpiece, best quality, (zentangle, mandala, tangle, entangle), 1girl, extremely detailed, dynamic angle, elegant, atmospheric, ecstasy of life, mechanical arm, neon lights, (black leather pants), (black leather jacket:1. 3), midriff, l, (short messy blue hair:1. 6),  , sharp focus, emitting diodes, smoke, artillery, sparks, racks, system unit, motherboard, by pascal blanche rutkowski repin artstation hyperrealism painting concept art of detailed character design matte painting, 4 k resolution blade runner",
+      "image": "/prompt-images/p104.png",
+      "cat": "dreamlike",
+      "run": 97
+    },
+    {
+      "name": "Neo-noir Style",
+      "prompt": "Disco elysium style, colourful abstract brush strokes, paint portrait, flirting, curly short hair, in a robot jacket, chiseled cheeks, tearful eyes, no make up, 1980, square jaw, dark lines, some scribbling, snow, sloppy, oil painting, cast in shadow, acrylic, sketch, heavy lines, HDR ",
+      "image": "/prompt-images/p105.png",
+      "cat": "dreamlike",
+      "run": 83
+    },
+    {
+      "name": "Astronaut",
+      "prompt": "Disco elysium style, colourful abstract brush strokes, paint portrait, flirting, curly short hair, in a robot jacket, chiseled cheeks, tearful eyes, no make up, 1980, square jaw, dark lines, some scribbling, snow, sloppy, oil painting, cast in shadow, acrylic, sketch, heavy lines, HDR ",
+      "image": "/prompt-images/p106.png",
+      "cat": "dreamlike",
+      "run": 78
+    },
+    {
+      "name": "Fairytale",
+      "prompt": "a fairy with colorful wings, charming girl, blonde hair, gold highlight, Surreal, underwater garden, filled with glowing plants, digital painting, high details, cinematic light, soft light, 8k",
+      "image": "/prompt-images/p107.png",
+      "cat": "dreamlike",
+      "run": 103
+    },
+    {
+      "name": "Dreamlike",
+      "prompt": " colorful, surrealism, dreamlike imagery, melting clocks, distorted reality, eccentric details, unexpected combinations. dreamlike scenes, unexpected combinations, fantastical imagery, surreal clothing, otherworldly backgrounds, ethereal lighting, dreamy quality.",
+      "image": "/prompt-images/p108.png",
+      "cat": "dreamlike",
+      "run": 90
+    },
+    {
+      "name": "Victorian Tale",
+      "prompt": "(Art Nouveau Maiden in Victorian Dress:1.2), a fusion of Art Nouveau aesthetics and Victorian fashion",
+      "image": "/prompt-images/p109.png",
+      "cat": "dreamlike",
+      "run": 56
+    },
+    {
+      "name": "Graffiti",
+      "prompt": "graffiti style young women blue eyes black hair highly detailed . street art, vibrant, urban, detailed, tag, mural , neon ambiance, abstract black oil, gear mecha, detailed acrylic, grunge, intricate complexity, rendered in unreal engine, photorealistic",
+      "image": "/prompt-images/p110.png",
+      "cat": "dreamlike",
+      "run": 81
+    },
+    {
+      "name": "Golden Goddess",
+      "prompt": "((cinematic light)), hyper detail, dramatic light, intricate details, (unreal goddess, chinese god, 1 girl, ethereal, golden eyes, himecut_hair, golden particles, white dress with gold wings) dark background covered chest",
+      "image": "/prompt-images/p111.png",
+      "cat": "dreamlike",
+      "run": 107
+    },
+    {
+      "name": "Nemesis",
+      "prompt": "Fantasy creature morphing from nemesis, diamond skin, sapphire hair, ice eyes, intricate detail, fantasy, blackmoon dreamlike, the fifth dimension theme in a whirlwind of glowing blended sparks and flashlights, perfect proportions, divine proportion, concept art, unrealistic digital painting by Artificial Nightmares, wlop, artgerm, soft global light, soft focus, smooth, 32 k resolution, Gerald Brom Macro photography, hyper detailed, trending on artstation, sharp focus, studio photo, intricate details, highly detailed",
+      "image": "/prompt-images/p112.png",
+      "cat": "dreamlike",
+      "run": 94
+    },
+    {
+      "name": "Villian",
+      "prompt": "Cinderella villain, pinup scifi, gloomy steampunk, dark undertones, madness city on background, Illustration, painting, fine art, 32K, rim lighting, artificial lighting, very detailed, realistic, fine art, deep colors. beautiful painting by Jeremy Mann, Carne Griffiths, Robert Oxley, Rich, artstation, hyperrealism painting concept art of detailed character design matte painting",
+      "image": "/prompt-images/p113.png",
+      "cat": "dreamlike",
+      "run": 103
+    },
+    {
+      "name": "Empress in Sandstorm",
+      "prompt": "Empress in sandstorm wind, mad sky hallucination by Mundford, luxury maximalist, photoshoot by Artificial Nightmares, Alberto Vargas, Vladimir Matyukhin, detailed face features, sharp eyes, extremely detailed, photorealistic, highly detailed, organic, dynamic, ultra realistic, high definition, intricate details, crisp quality, James jean, Brian froud, Ross Tran photography, close-up, hyper detailed, trending on artstation, sharp focus, studio photo, intricate details, highly detailed, by Bayard Wu",
+      "image": "/prompt-images/p114.png",
+      "cat": "dreamlike",
+      "run": 85
+    },
+    {
+      "name": "Great Satyr",
+      "prompt": "person with long black hair is posing for the camera, in the style of hannah yata, light brown and light black, princesscore, distinctive noses, chicano-inspired, he jiaying, curvilinear --ar 23:24 - ",
+      "image": "/prompt-images/p6s.png",
+      "cat": "dreamlike",
+      "run": 118
+    },
+    {
+      "name": "Lady of Darkness",
+      "prompt": "void, epic, baroque art nouveau, manga, james jean, mucha, yoshitaka amano, photorealistic rendering, 3ds Max + V-Ray, extremely detailed and complex, center composition, elegant, vfx, unreal engine 5, Octane rendering, very contrasting, very sharp lines -",
+      "image": "/prompt-images/p15s.png",
+      "cat": "the-dark-world",
+      "run": 98
+    },
+    {
+      "name": "Werewolf",
+      "prompt": "Final Fantasy XIV Miqo'te paladin, wolf, character concept, hugging, dramatic light",
+      "image": "/prompt-images/p17s.png",
+      "cat": "the-dark-world",
+      "run": 76
+    },
+    {
+      "name": "Clown",
+      "prompt": "clown, birthday party, horror, smiling, clown make up, Photography, hyper realistic, super detailed, horror concept, --ar 16:9",
+      "image": "/prompt-images/clown.png",
+      "cat": "the-dark-world",
+      "run": 103
+    },
+    {
+      "name": "Queen of Ice",
+      "prompt": "In a DnD style, wide angle shot, a woman stands in a neon dress and black coat, silver hair flowing. Her heart-shaped face features blue eyes, exuding mystery and grace. The scene blends delicate light and shadow, echoing a Canon EOS R5 photo, with a sci-fi and fantasy touch. --ar 9:16 --v 6.0 --s 750 ",
+      "image": "/prompt-images/ice.png",
+      "cat": "the-dark-world",
+      "run": 84
+    },
+    {
+      "name": "Warrior",
+      "prompt": "DnD art style, Muscular woman with steel-grey eyes and jet-black hair, wearing leather attire with scrap metal reinforcements, standing beside a hoverbike, in a dusty wasteland. The character should look mysterious and worried, highlighted by delicate light and shadow. Rendered in a high-precision CG realistic style, similar to a Canon EOS R5 F1.2 ISO 100 35mm photo, in a science fiction and fantasy setting. --ar 9:16 --v 6.0 ",
+      "image": "/prompt-images/warrior.png",
+      "cat": "the-dark-world",
+      "run": 71
+    },
+    {
+      "name": "Bloody Girl",
+      "prompt": "extremely detailed CG unity 8k wallpaper portrait of a vampire woman biting the viewer in a victorian back alley, white hair, 8k, night time, tan skin, mouth open, white shredded dress, crawling on ground, vampire fangs, blood dripping from mouth, dramatic lighting, by greg rutkowski, night sky, stars, full moon",
+      "image": "/prompt-images/vampire.png",
+      "cat": "the-dark-world",
+      "run": 92
+    },
+    {
+      "name": "Villain",
+      "prompt": "Cinderella villain, pinup scifi, gloomy steampunk, dark undertones, madness city on background, Illustration, painting, fine art, 32K, rim lighting, artificial lighting, very detailed, realistic, fine art, deep colors. beautiful painting by Jeremy Mann, Carne Griffiths, Robert Oxley, Rich, artstation, hyperrealism painting concept art of detailed character design matte painting",
+      "image": "/prompt-images/villain.png",
+      "cat": "the-dark-world",
+      "run": 90
+    },
+    {
+      "name": "White Princess",
+      "prompt": "vampire blonde as can exist, with curly thick golden hair and eyes the color of pale sapphire, in a white dress studded with diamonds, she was accompanied, as well as her appearance was preceded by white dead nenufars, concept art by Artificial Nightmares, trending on artstation, sharp focus, studio photo, intricate details, highly detailed, by greg rutkowski, professional ominous concept art, by artgerm and greg rutkowski, an intricate, elegant, highly detailed digital painting, concept art, smooth, sharp focus, illustration, in the style of simon stalenhag, wayne barlowe, and igor kieryluk",
+      "image": "/prompt-images/whiteprincess.png",
+      "cat": "the-dark-world",
+      "run": 79
+    },
+    {
+      "name": "Thorn Knight",
+      "prompt": "3d model, beautiful skinny person in crown of thorns, more spikes, in the style of realistic and hyper-detailed renderings, anime-inspired characters, realistic portraiture, heistcore, dragoncore, realistic figures, delicate realism, dark colors",
+      "image": "/prompt-images/thorn.png",
+      "cat": "the-dark-world",
+      "run": 107
+    },
+    {
+      "name": "Nemesis",
+      "prompt": "Fantasy creature morphing from nemesis, diamond skin, sapphire hair, ice eyes, intricate detail, fantasy, blackmoon dreamlike, the fifth dimension theme in a whirlwind of glowing blended sparks and flashlights, perfect proportions, divine proportion, concept art, unrealistic digital painting by Artificial Nightmares, wlop, artgerm, soft global light, soft focus, smooth, 32 k resolution, Gerald Brom Macro photography, hyper detailed, trending on artstation, sharp focus, studio photo, intricate details, highly detailed",
+      "image": "/prompt-images/nemesis.png",
+      "cat": "the-dark-world",
+      "run": 82
+    },
+    {
+      "name": "Gof of Revenge",
+      "prompt": "zombie, horror, black and red, by syd mead, cold color palette, muted colors, detailed, 8k",
+      "image": "/prompt-images/revenge.png",
+      "cat": "the-dark-world",
+      "run": 73
+    },
+    {
+      "name": "Bloody Casino",
+      "prompt": "3d game style, beautiful casino woman celebrating pose in casino room, party light, blood dripping from mouth, dramatic lighting, by greg rutkowski, 8k",
+      "image": "/prompt-images/casino.png",
+      "cat": "the-dark-world",
+      "run": 67
+    },
+    {
+      "name": "Exorcist",
+      "prompt": "exorcist, bloody clothing, Dim Lighting, 70s Aesthetic, Eerie Shadows, Religious Symbols, Priestly Attire, perfect face, 8k",
+      "image": "/prompt-images/exo.png",
+      "cat": "the-dark-world",
+      "run": 92
+    },
+    {
+      "name": "Divergent",
+      "prompt": " clothing, with a damp and steamy highly detailed spaceship corridor in the background, sci-fi, flickering halogen lamps, muted colors, high dynamic range, aggressive pose, sultry, perfect face, detailed face, perfect body, alien tattoos, smudge, oil greased skin, complex details, highly detailed body, highly detailed skin, highly detailed face, reflective textures, wet skin, dripping water, The Alien film franchise, photorealistic, masterpiece, hyperrealism, analog style, 8K UHD, RAW, octan render, concept art, professionally color graded, muted LUT, HR Giger, Hans Ruedi Giger, by Aaron Horkey and Jeremy Mann",
+      "image": "/prompt-images/divergent.png",
+      "cat": "the-dark-world",
+      "run": 108
+    },
+    {
+      "name": "Cursed Lady",
+      "prompt": "a black and white photo of a woman holding a candle, inspired by Kati Horna, baroque, [ western film ], giraud, with high cheekbones, elizabeth taylor, 6 4 0, werewolf”, 2 0",
+      "image": "/prompt-images/lady.png",
+      "cat": "the-dark-world",
+      "run": 97
+    }
+  ],
+  "male_prompts": [
+    {
+      "name": "Cyberpunk style",
+      "prompt": "standing Sheen Holographic Futuristic sci-fi fashion cyberpunk, (neotokyo), synthwave, (aesthetics), futuristic, bladerunner movie scene by ismail inceoglu dragan bibin hans thoma greg rutkowski Alexandros Pyromallis Nekro Rene Margitte illustrated Perfect face, fine details, realistic shaded, fine-face"
+    },
+    {
+      "name": "Tarot Cards",
+      "prompt": "((tarot card with intricate detailed frame around the outside)) | side profile of cyberpunk head with large moon in background| cyberpunk | styled in Art Nouveau | insanely detailed | embellishments | high definition | concept art | digital art | vibrant"
+    },
+    {
+      "name": "Lost City",
+      "prompt": "Storm Rain movie Jacket coat, Futuristic sci-fi fashion, royal attire by ismail inceoglu dragan bibin hans thoma greg rutkowski Alexandros Pyromallis Nekro Rene Margitte illustrated Perfect face, sharp chine, fine details, realistic shaded, fine-face, pretty face cyberpunk, neotokyo, synthwave, aesthetics, futuristic, low-emission-neon, bladerunner movie scene"
+    },
+    {
+      "name": "Superhero",
+      "prompt": "superhero, Masterpiece, Studio Quality, 6k , toa, toaair, 1boy, glowing, axe, mecha, science_fiction, solo, weapon, jungle , neon background, nature, outdoors, solo, weapon, dynamic lighting, detailed shading, digital texture painting"
+    },
+    {
+      "name": "Linkedin Profile picture with colorful background",
+      "prompt": "a cool linkedin profile picture, with colorful background, bright colors and luminous, photography, super detail, stunning, beautiful, soft light, 8k"
+    },
+    {
+      "name": "Linkedin Profile picture with monochromatic background",
+      "prompt": "a cool linkedin profile picture of young business people, with monochromatic background, western clothes, photography, super detail, stunning, beautiful, soft light, 8k"
+    },
+    {
+      "name": "Older version",
+      "prompt": "old people, a older version of myself in next few decades, modern clothes, full color, super realistic studio shot, professional photography portrait shot, soft light, beautiful, super details, 8k"
+    },
+    {
+      "name": "Younger version",
+      "prompt": "baby face, young people, a younger version of myself, modern clothes, full color, super realistic studio shot, professional photography portrait shot, soft light, beautiful, super details, 8k"
+    },
+    {
+      "name": "Brandon Woelfel",
+      "prompt": "by Brandon Woelfel ,((Acid colors dust particles, 64K, expressive brush strokes, deep yellow explosions, cosmic energy)), (a cyberpunk armored girl), Thriftcore, Surgeon, highly detailed, Swirling Zinc, full of color, RTX, 4K., Dusty, appearance, details, detailed, intricated"
+    },
+    {
+      "name": "OPPENHEIMER",
+      "prompt": "Robert Oppenheimer, 50s scientist, Father of the Atomic Bomb, Photo-realistic, Scientist, Nuclear explosion as background, 50s photo style, digital painting, hyperrealistic, fantasy, sharp focus, sci-fi, stunningly beautiful, dystopian, cinematic lighting, dark, smooth, fine face, fine cut, sharp cut, muted color, 64k, super HD"
+    },
+    {
+      "name": "Groom in the English countryside",
+      "prompt": "groom, 20s costume, Emily of New Moon style, countryside, old age, vintage futuristic boombox on shattered grass, dead flowers in the Tokyo comic grunge style, soft light, sharp cut, sharp focus, oil painting, high detail, 8k"
+    },
+    {
+      "name": "Pixel",
+      "prompt": "pixelated character, developer working on computer, pixelated face, fine face, beautiful, RPG character, 8bit, pixelated background, colorful background, high detail, pixel, surrealism, pixel art by Aleksandra Jovanic --v 5"
+    },
+    {
+      "name": "Final Fantasy",
+      "prompt": "Warrior, Golden Armor, Final Fantasy Character, Final Fantasy Game, Fantasy game dungeon battle, DND characters, hyperrealism, hyper realistic, stunning, hyper detailed --v 5.2"
+    },
+    {
+      "name": "Manga",
+      "prompt": "Exaggerated manga features, intricate clothing patterns, elaborate background settings, vibrant and bold lighting, crisp and detailed linework,  Large expressive eyes, dynamic poses, exaggerated emotions, stylized clothing, manga-inspired backgrounds, vibrant lighting, anime-like quality."
+    },
+    {
+      "name": "Saxaphone player",
+      "prompt": "Drawn by albrecht Durer, Ultra Detail, LSD, DMT, Style : Leonardo Da Vinci Sketch, Mechanical Drawing, young saxaphone player cyberpunk, headband, futuristic braids, sunglasses"
+    },
+    {
+      "name": "Art Nouveau",
+      "prompt": "a man wearing british 1850s white clothes, art nouveau style, full of hyper details, Whiplash line, New Encounters with Books.A man reading in the library, A sunny day, Sparkles, a detailed illustration of, gold and blue highlight, sharp cut, oil painting, 8k."
+    },
+    {
+      "name": "Fairy",
+      "prompt": "a fairy with colorful wings, charming boy, colorful hair, gold highlight, Surreal, underwater garden, filled with glowing plants, digital painting, high details, cinematic light, soft light, 8k"
+    },
+    {
+      "name": "Musician",
+      "prompt": "5 layer painted surreal dystopian cyberpunk alien saxaphone player biopunk with precisionist anatomical lines, rain, utopic, inticrate detailed, elegant, grotesque, ultrasharp, deep field, rainbow, translucent, iridescent, accent lighting, brilliantly neon colors, pop art, impasto, palette knife, epic photographic cinematography --ar 16:9 --style raw"
+    },
+    {
+      "name": "Astronaut",
+      "prompt": "astronaut, surreal dystopian alien stargate portal biopunk with precisionist anatomical lines, rain, utopic, inticrate detailed, elegant, grotesque, ultrasharp, deep field, rainbow, translucent, iridescent, accent lighting, brilliantly neon colors, pop art, impasto, palette knife, epic photographic cinematography --ar 16:9 --style raw"
+    },
+    {
+      "name": "Captain America",
+      "prompt": "Captain America style, patriotism, strength, honor, red, white, blue, star-spangled shield, heroic stance, determination, courage, bold lines, dynamic composition, vibrant colors, comic book art, realism, timeless appeal, high details"
+    },
+    {
+      "name": "Loki",
+      "prompt": "Loki, Marvel character, Marvel Style, Mischief, cunning, elegance, green and gold, regal attire, enigmatic smile, illusions, dynamic poses, complex motives, ever-shifting allegiances, charismatic, trickster, god of mischief, shape-shifting."
+    },
+    {
+      "name": "Thor",
+      "prompt": "Thor, Marvel character, Norse mythology, thunderous power, Mjolnir, red cape, heroic stance, lightning effects, noble determination, warrior of Asgard, protector of realms, thunder god, worthy, hammer-wielding, Asgardian prince."
+    },
+    {
+      "name": "Doctor Strange",
+      "prompt": "Mystical arts, ancient sorcery, magical symbols, red cloak, intricate gestures, otherworldly realms, Eye of Agamotto, Stephen Strange, master of the mystic arts, time manipulation, powerful mysterious sorceress, casting lightning magic, detailed clothing, sharp cut, movie shot"
+    },
+    {
+      "name": "Film Noir",
+      "prompt": "Shadowy intrigue, black and white cinematography, trench coats, fedoras, rainy streets, femme fatales, moody lighting, cigarette smoke, private detectives, moral ambiguity, crime and deception, gritty urban settings, hardboiled dialogue."
+    },
+    {
+      "name": "Art Decor",
+      "prompt": "face focused, man in Glamorous 1920s and 1930s aesthetic, gold, geometric shapes, bold lines, metallic accents, opulent elegance, sleek and streamlined design, jazz age influence, luxury and sophistication, Great Gatsby era, symmetrical patterns, vintage allure."
+    },
+    {
+      "name": "Harry Potter",
+      "prompt": "Wizard avatar, robes, wand, enchanted background, mystical aura, scar, glasses, lightning bolt, magical prowess, adventurous spirit, brave, Hogwarts-inspired, spellcasting, book of spells, mystical creatures, secret passages, quill and parchment, magical education, cinematic light, sharp cut, cinematic shot, beautiful, high detail face, beautiful face"
+    },
+    {
+      "name": "Star War",
+      "prompt": "Jedi attire, Star War, cosmos, light swords, lightsaber, galactic background, wise expression, the Force, intergalactic heroism, epic battles, destiny, iconic characters, space adventure, neon, cinematic light, sharp cut, sharp lines, illustrated Perfect face, fine details, realistic shaded, fine-face"
+    },
+    {
+      "name": "Lord of the Rings",
+      "prompt": "Lord of the Rings, Elven attire, cloak, fine face, perfect face, mystical background, ancient scrolls, epic journey, mythical creatures, sword and shield, destiny's quest, Middle-earth ambiance, epic screen, epic light, cinematic light, Surreal, garden, filled with glowing plants, digital painting, high details, cinematic light, soft light, 8k"
+    },
+    {
+      "name": "Syd Mead",
+      "prompt": "by syd mead, cold color palette, muted colors, detailed, 8k"
+    },
+    {
+      "name": "Rustic",
+      "prompt": "rustic, earthy, Natural lighting, Highly detailed, Trendy, vogue magazine style, by fashion illustrators megan hess and david downton, watercolor effect, Sharp focus."
+    },
+    {
+      "name": "The Flash",
+      "prompt": "Scarlet Speedster, lightning trail, Central City, Barry Allen, time travel, crimson suit, lightning bolt emblem, super speed, motion effects, Central City streets, lightning storm backdrop, cosmic treadmill, perfect line, smooth, perfect face, cinematic shot, 64K, details"
+    },
+    {
+      "name": "Aquaman",
+      "prompt": "Aquaman, King of Atlantis, underwater kingdom, telepathy, sea creatures, Trident of Neptune, aquatic armor, trident, underwater backdrop, marine life, Atlantis cityscape, underwater ruins, shimmering ocean depths, sharp cut, sharp line, super realistic, cinematic shot, hyper details, mega HD, 64k"
+    },
+    {
+      "name": "Van Gogh",
+      "prompt": "Van Gogh art, drawn by Van Gogh, Bold brushwork, swirling textures, vibrant colors, impasto technique, expressive lines, starry night, sunflowers, post-impressionism, oil painting, high details"
+    },
+    {
+      "name": "Nemesis",
+      "prompt": "Fantasy creature morphing from nemesis, diamond skin, sapphire hair, ice eyes, intricate detail, fantasy, blackmoon dreamlike, the fifth dimension theme in a whirlwind of glowing blended sparks and flashlights, perfect proportions, divine proportion, concept art, unrealistic digital painting by Artificial Nightmares, wlop, artgerm, soft global light, soft focus, smooth, 32 k resolution, Gerald Brom Macro photography, hyper detailed, trending on artstation, sharp focus, studio photo, intricate details, highly detailed"
+    },
+    {
+      "name": "Picasso",
+      "prompt": "Art by Picasso, oil painting, Cubist abstraction, fragmented forms, geometric shapes, multiple perspectives, blue period, African influences, distorted figures, modern art, colorful."
+    },
+    {
+      "name": "Leonardo da Vinci",
+      "prompt": "Leonardo da Vinci art, by Leonardo da Vinci, Realistic anatomy, sfumato technique, detailed precision, subtle shading, Renaissance art, The Last Supper, scientific sketches, oil painting, soft light, details"
+    },
+    {
+      "name": "The Scream",
+      "prompt": "Edvard Munch art, Symbolism, emotional intensity, haunting imagery, The Scream, psychological themes,  graphic art—consisting of etchings, drypoints, lithographs, and woodcuts"
+    },
+    {
+      "name": "Rembrandt van Rijn style",
+      "prompt": "Rembrandt van Rijn style, Chiaroscuro, dramatic lighting, realistic portraiture, Baroque art, chiaroscuro, the theatrical employment of light and shadow, muted color, painting"
+    },
+    {
+      "name": "Jackson Pollock",
+      "prompt": "Jackson Pollock style, Action painting, splatters and drips, chaotic energy, abstract expressionism, unconventional techniques, colorful, smooth, fine face, perfect face"
+    },
+    {
+      "name": "dreamlike",
+      "prompt": "colorful, surrealism, dreamlike imagery, melting clocks, distorted reality, eccentric details, unexpected combinations. dreamlike scenes, unexpected combinations, fantastical imagery, surreal clothing, otherworldly backgrounds, ethereal lighting, dreamy quality."
+    },
+    {
+      "name": "Joker",
+      "prompt": "Fashion photography of a joker, 1800s renaissance, clown makeup, editorial, insanely detailed and intricate, hyper-maximal, elegant, hyper-realistic, warm lighting, photography, photorealistic, 8k"
+    },
+    {
+      "name": "Martin Asin",
+      "prompt": "an painting on the canvas of a person in colorful tones, in the style of martin ansin, cracked, serene faces, dimitry roulland, blends elements of surrealism, abstract expressionism, and pop art, vibrant colors, bold brushstrokes, and intricate details, highly expressive and emotive, paint dripping technique, gorgeous colors, geometric --ar 117:146 --s 750 --v 5.2,"
+    },
+    {
+      "name": "Graffiti",
+      "prompt": "graffiti style young man blue eyes black hair highly detailed . street art, vibrant, urban, detailed, tag, mural , neon ambiance, abstract black oil, gear mecha, detailed acrylic, grunge, intricate complexity, rendered in unreal engine, photorealistic"
+    },
+    {
+      "name": "Villian",
+      "prompt": "Cinderella villain, pinup scifi, gloomy steampunk, dark undertones, madness city on background, Illustration, painting, fine art, 32K, rim lighting, artificial lighting, very detailed, realistic, fine art, deep colors. beautiful painting by Jeremy Mann, Carne Griffiths, Robert Oxley, Rich, artstation, hyperrealism painting concept art of detailed character design matte painting"
+    },
+    {
+      "name": "3d model",
+      "prompt": "3d model, beautiful skinny boy in crown of thorns, more spikes, in the style of realistic and hyper-detailed renderings, anime-inspired characters, realistic portraiture, heistcore, dragoncore, realistic figures, delicate realism, dark colors"
+    },
+    {
+      "name": "Priest",
+      "prompt": "a priest featured on cg society, fantasy art, flowing red hair, lightning mage spell icon, benevolent android necromancer, magic light, high priest tarot card, anime god, portrait of celtic god, featured on art station, fine detail, hyper detail, perfect hand, sharp cut, smooth"
+    },
+    {
+      "name": "Future fantasy",
+      "prompt": "Cyberpunk, technology, boy, future fantasy, tattoo, 8k, high quality, bionics, cg art"
+    },
+    {
+      "name": "Sandro Botticelli",
+      "prompt": "art by Sandro Botticelli, Italian Renaissance, elegant lines, harmonious colors, a sense of balance and proportion, light color, soft light, canvas painting, high details, 8k"
+    },
+    {
+      "name": "Neo-noir style",
+      "prompt": "Disco elysium style, colourful abstract brush strokes, paint portrait of girl, flirting, curly short hair, in a robot jacket, chiseled cheeks, tearful eyes, no make up, 1980, square jaw, dark lines, some scribbling, snow, sloppy, oil painting, cast in shadow, acrylic, sketch, heavy lines, HDR Neo-Noir style"
+    },
+    {
+      "name": "Maximalism Details",
+      "prompt": "high resolution 8k, Erté + Mucha master painter, Byzantine artwork, young gentleman close up face, complementary colours,  perfect skin, feathers, intricate background, psychedelic  hair, elegant white lace robe,  hen,  steampunk ,gemstones,  8k,  vivid  colours,  floating, ruby, emerald accents, delicate features, gold, volumetric lighting,  ,  --ar 12:24 --chaos 35 --uplight"
+    }
+  ],
+  "female_prompts": [
+    {
+      "name": "Cyberpunk style",
+      "prompt": "standing Sheen Holographic Futuristic sci-fi fashion cyberpunk, (neotokyo), synthwave, (aesthetics), futuristic, bladerunner movie scene by ismail inceoglu dragan bibin hans thoma greg rutkowski Alexandros Pyromallis Nekro Rene Margitte illustrated Perfect face, fine details, realistic shaded, fine-face"
+    },
+    {
+      "name": "Tarot Cards",
+      "prompt": "((tarot card with intricate detailed frame around the outside)) | side profile of cyberpunk head with large moon in background| cyberpunk | styled in Art Nouveau | insanely detailed | embellishments | high definition | concept art | digital art | vibrant"
+    },
+    {
+      "name": "The lost city",
+      "prompt": "Storm Rain movie Jacket coat, Futuristic sci-fi fashion, royal attire by ismail inceoglu dragan bibin hans thoma greg rutkowski Alexandros Pyromallis Nekro Rene Margitte illustrated Perfect face, sharp chine, fine details, realistic shaded, fine-face, pretty face cyberpunk, neotokyo, synthwave, aesthetics, futuristic, low-emission-neon, bladerunner movie scene"
+    },
+    {
+      "name": "Neon theme",
+      "prompt": "beautiful pale cyberpunk female with heavy black eyeliner, blue eyes, shaved side haircut, hyper detail, cinematic lighting, magic neon, dark red city --ar 9:16 --testp --upbeta"
+    },
+    {
+      "name": "Greek godness with cinematic lighting",
+      "prompt": "powerful mysterious sorceress, casting lightning magic, detailed clothing, digital painting, hyperrealistic, fantasy, Surrealist, full body, artstation, highly detailed, sharp focus, sci-fi, stunningly beautiful, dystopian, iridescent gold, cinematic lighting, dark"
+    },
+    {
+      "name": "Ancient Greek women",
+      "prompt": "beautiful ancient greek woman reclining on a greek armchair and textured shawl and dress, elegant greek palace textured background, chaos, intricate details, by Terese Nielsen, by Julek Heller, Canvas, Still-Life, Airbrush, Photoshoot, Product-View, Closeup-View, Exposure, Tonal Colors, Pantone,Uplift background, 8k"
+    },
+    {
+      "name": "Linkedin Profile picture with colorful background",
+      "prompt": "a cool linkedin profile picture, with colorful background, bright colors and luminous, photography, super detail, stunning, beautiful, soft light, 8k"
+    },
+    {
+      "name": "Linkedin Profile picture with monochromatic background",
+      "prompt": "a cool linkedin profile picture of young business people, with monochromatic background, western clothes, photography, super detail, stunning, beautiful, soft light, 8k"
+    },
+    {
+      "name": "Older version",
+      "prompt": "old people, a older version of myself in next few decades, modern clothes, full color, super realistic studio shot, professional photography portrait shot, soft light, beautiful, super details, 8k"
+    },
+    {
+      "name": "Younger version",
+      "prompt": "baby face, young people, a younger version of myself, modern clothes, full color, super realistic studio shot, professional photography portrait shot, soft light, beautiful, super details, 8k"
+    },
+    {
+      "name": "Indigo Velvet",
+      "prompt": "Highly detailed photorealistic female character design, centered, symmetrical, full body portrait, front view, looking at viewer, Long hairs cascades in waves down her back, adorned with delicate silver hairpins. almond-shaped eyes, Her skin is pale porcelain, contrasted by a touch of soft rosy blush on her cheeks. She wears an asymmetrical gown of deep indigo velvet, embroidered with constellations in silver thread. Around her neck rests a pendant containing a captured starlight, casting a gentle glow on her neckline, photorealism, maximum details, perfect body, perfect anatomy"
+    },
+    {
+      "name": "Punk Goddness",
+      "prompt": "Masterpiece, Best Quality, Watercolor and pencil, digital painting, a ((gorgeous)) punk goddess with ((pink)) hair adorned with stars, ((gold)) futuristic fashion, Sabrina Rose, finely detailed, soft dynamic lighting, by Mario Testino, by Agnes Cecile, by artgerm, by Carne Griffiths, ((white background)), minimalism"
+    },
+    {
+      "name": "Bride in the English countryside",
+      "prompt": "bride wearing white wedding dress, 20s costume, Emily of New Moon style, countryside, old age, vintage futuristic boombox on shattered grass, dead flowers in the Tokyo comic grunge style, soft light, sharp cut, sharp focus, oil painting, high detail, 8k"
+    },
+    {
+      "name": "Manga",
+      "prompt": "Exaggerated manga features, intricate clothing patterns, elaborate background settings, vibrant and bold lighting, crisp and detailed linework,  Large expressive eyes, dynamic poses, exaggerated emotions, stylized clothing, manga-inspired backgrounds, vibrant lighting, anime-like quality."
+    },
+    {
+      "name": "Saxaphone player",
+      "prompt": "Drawn by albrecht Durer, Ultra Detail, LSD, DMT, Style : Leonardo Da Vinci Sketch, Mechanical Drawing, young saxaphone player cyberpunk, headband, futuristic braids, sunglasses"
+    },
+    {
+      "name": "Art Nouveau",
+      "prompt": "a girl wearing british 1850s white dress, art nouveau style, full of hyper details, Whiplash line, New Encounters with Books.A girl reading in the library, A sunny day, Sparkles, a detailed illustration of, gold and blue highlight, sharp cut, oil painting, 8k."
+    },
+    {
+      "name": "Fairy",
+      "prompt": "a fairy with colorful wings, charming girl, blonde hair, gold highlight, Surreal, underwater garden, filled with glowing plants, digital painting, high details, cinematic light, soft light, 8k"
+    },
+    {
+      "name": "Pearl Earring Girl",
+      "prompt": "Pearl Earring Girl painting styles, a young woman in a dark shallow space, an intimate setting that draws the viewer's attention exclusively on her. She wears a blue and gold turban, the titular pearl earring, and a gold jacket with a visible white collar beneath, oil painting drawn by the Dutch painter Johannes Vermeer in the 17th century, soft light, high details"
+    },
+    {
+      "name": "Monalisa",
+      "prompt": "Mona Lisa style, enigmatic charm, serene, mysterious expression, delicate brushwork, soft transitions, harmonious color palette, engaging gaze, half-smile, technological elements, Monalisa painting, Leonardo da Vinci painting, hyper details, oil painting, 8k"
+    },
+    {
+      "name": "Musician",
+      "prompt": "5 layer painted surreal dystopian cyberpunk alien saxaphone player biopunk with precisionist anatomical lines, rain, utopic, inticrate detailed, elegant, grotesque, ultrasharp, deep field, rainbow, translucent, iridescent, accent lighting, brilliantly neon colors, pop art, impasto, palette knife, epic photographic cinematography --ar 16:9 --style raw"
+    },
+    {
+      "name": "Astronaut",
+      "prompt": "astronaut, surreal dystopian alien stargate portal biopunk with precisionist anatomical lines, rain, utopic, inticrate detailed, elegant, grotesque, ultrasharp, deep field, rainbow, translucent, iridescent, accent lighting, brilliantly neon colors, pop art, impasto, palette knife, epic photographic cinematography --ar 16:9 --style raw"
+    },
+    {
+      "name": "Soccer (anime)",
+      "prompt": "Photo of fusion of a Soccer PLAYER, style of laurie greasley, studio ghibli, akira toriyama, james gilleard, genshin impact, trending pixiv fanbox, acrylic palette knife, 4k, vibrant colors, devinart, trending on artstation, low details"
+    },
+    {
+      "name": "Scarlet Witch",
+      "prompt": "Scarlet witch, Marvel character, Reality manipulation, chaos magic, scarlet hues, intense gaze, floating objects, mystic energy, emotional depth, ethereal aura, hex spells, powerful sorceress, Wanda Maximoff, mind control, reality-warping, cinematic light, live action"
+    },
+    {
+      "name": "Wonder Woman",
+      "prompt": "Wonder Woman Dress up, Delicate Smooth female, bust Portrait, Asian actress face, super Clear facial details, elegant, realistic: 1, Perspective, highly detailed, digital painting, art station, concept art, Smooth, Sharp focus, illustration, 8k"
+    },
+    {
+      "name": "Urban style",
+      "prompt": "elegant girl in urban outfit, cute fine face, rounded eyes, digital painting, fan art, pixiv, by Ilya Kuvshinov, katsuhiro otomo ghost-in-the-shell, magali villeneuve, artgerm, Jeremy Lipkin and Michael Garmash and Rob Rey"
+    },
+    {
+      "name": "Star War",
+      "prompt": "Jedi attire, Star War, cosmos, light swords, lightsaber, galactic background, wise expression, the Force, intergalactic heroism, epic battles, destiny, iconic characters, space adventure, neon, cinematic light, sharp cut, sharp lines, illustrated Perfect face, fine details, realistic shaded, fine-face"
+    },
+    {
+      "name": "Lord of the Rings",
+      "prompt": "Lord of the Rings, Elven attire, cloak, fine face, perfect face, mystical background, ancient scrolls, epic journey, mythical creatures, sword and shield, destiny's quest, Middle-earth ambiance, epic screen, epic light, cinematic light, Surreal, garden, filled with glowing plants, digital painting, high details, cinematic light, soft light, 8k"
+    },
+    {
+      "name": "Neo-Noir style",
+      "prompt": "Disco elysium style, colourful abstract brush strokes, paint portrait, flirting, curly short hair, in a robot jacket, chiseled cheeks, tearful eyes, no make up, 1980, square jaw, dark lines, some scribbling, snow, sloppy, oil painting, cast in shadow, acrylic, sketch, heavy lines, HDR"
+    },
+    {
+      "name": "White Princess",
+      "prompt": "vampire blonde as can exist, with curly thick golden hair and eyes the color of pale sapphire, in a white dress studded with diamonds, she was accompanied, as well as her appearance was preceded by white dead nenufars, concept art by Artificial Nightmares, trending on artstation, sharp focus, studio photo, intricate details, highly detailed, by greg rutkowski, professional ominous concept art, by artgerm and greg rutkowski, an intricate, elegant, highly detailed digital painting, concept art, smooth, sharp focus, illustration, in the style of simon stalenhag, wayne barlowe, and igor kieryluk"
+    },
+    {
+      "name": "Priestess",
+      "prompt": "a priestess featured on cg society, fantasy art, very long flowing red hair, lightning mage spell icon, benevolent android necromancer, magic light, high priestess tarot card, anime goddess, portrait of celtic goddess, featured on art station, fine detail, hyper detail, perfect hand, sharp cut, smooth"
+    },
+    {
+      "name": "Syd Mead",
+      "prompt": "by syd mead, cold color palette, muted colors, detailed, 8k"
+    },
+    {
+      "name": "Van Gogh",
+      "prompt": "Van Gogh art, drawn by Van Gogh, Bold brushwork, swirling textures, vibrant colors, impasto technique, expressive lines, starry night, sunflowers, post-impressionism, oil painting, high details"
+    },
+    {
+      "name": "Monet",
+      "prompt": "20s costume, Monet styles, Claude Monet, art by Claude Monet, Soft brushstrokes, light and color play, outdoor scenes, water lilies, haystacks, impressionism, natural lighting, flower and water, hyper details, painting, oil painting"
+    },
+    {
+      "name": "Picasso",
+      "prompt": "Art by Picasso, oil painting, Cubist abstraction, fragmented forms, geometric shapes, multiple perspectives, blue period, African influences, distorted figures, modern art, colorful."
+    },
+    {
+      "name": "Leonardo da Vinci",
+      "prompt": "Leonardo da Vinci art, by Leonardo da Vinci, Realistic anatomy, sfumato technique, detailed precision, subtle shading, Renaissance art, The Last Supper, scientific sketches, oil painting, soft light, details"
+    },
+    {
+      "name": "The Scream",
+      "prompt": "Edvard Munch art, Symbolism, emotional intensity, haunting imagery, The Scream, psychological themes,  graphic art—consisting of etchings, drypoints, lithographs, and woodcuts"
+    },
+    {
+      "name": "Rembrandt van Rijn style",
+      "prompt": "Rembrandt van Rijn style, Chiaroscuro, dramatic lighting, realistic portraiture, Baroque art, chiaroscuro, the theatrical employment of light and shadow, muted color, painting"
+    },
+    {
+      "name": "Jackson Pollock",
+      "prompt": "Jackson Pollock style, Action painting, splatters and drips, chaotic energy, abstract expressionism, unconventional techniques, colorful, smooth, fine face, perfect face"
+    },
+    {
+      "name": "dreamlike",
+      "prompt": "colorful, surrealism, dreamlike imagery, melting clocks, distorted reality, eccentric details, unexpected combinations. dreamlike scenes, unexpected combinations, fantastical imagery, surreal clothing, otherworldly backgrounds, ethereal lighting, dreamy quality."
+    },
+    {
+      "name": "Brush Strokes",
+      "prompt": "Disco elysium style, colourful abstract brush strokes, paint portrait of girl, flirting, curly short hair, in a robot jacket, chiseled cheeks, tearful eyes, no make up, 1980, square jaw, dark lines, some scribbling, snow, sloppy, oil painting, cast in shadow, acrylic, sketch, heavy lines, HDR Neo-Noir style"
+    },
+    {
+      "name": "Elegant Lady",
+      "prompt": "high resolution 8k, Erté + Mucha master painter, Byzantine artwork, young lady close up face, complementary colours,  perfect skin, feathers, intricate background, psychedelic  hair, elegant white lace robe,  hen,  steampunk ,gemstones,  8k,  vivid  colours,  floating, ruby, emerald accents, delicate features, gold, volumetric lighting,  ,  --ar 12:24 --chaos 35 --uplight"
+    },
+    {
+      "name": "Martin Asin",
+      "prompt": "an painting on the canvas of a person in colorful tones, in the style of martin ansin, cracked, serene faces, dimitry roulland, blends elements of surrealism, abstract expressionism, and pop art, vibrant colors, bold brushstrokes, and intricate details, highly expressive and emotive, paint dripping technique, gorgeous colors, geometric --ar 117:146 --s 750 --v 5.2,"
+    },
+    {
+      "name": "3D model",
+      "prompt": "3d model, beautiful skinny girl in crown of thorns, more spikes, in the style of realistic and hyper-detailed renderings, anime-inspired characters, realistic portraiture, heistcore, dragoncore, realistic figures, delicate realism, dark colors"
+    },
+    {
+      "name": "Dancer",
+      "prompt": "dancer with feathers and jewelry at night on the beach by the fire in the style of magali villeneuve, eve ventrue, anna dittmann, realistic depiction of light, luminous pointillism, daz3d, the stars art group (xing xing), sultan mohammed, burned/charred"
+    },
+    {
+      "name": "Underwater",
+      "prompt": "underwater photography, by greg rutkowski and magali villeneuve, vibrant colors, volumetric fog, volumetric lighting, Hyperrealism"
+    },
+    {
+      "name": "Bloody girl",
+      "prompt": "extremely detailed CG unity 8k wallpaper portrait of a vampire woman biting the viewer in a victorian back alley, white hair, 8k, night time, tan skin, mouth open, white shredded dress, crawling on ground, vampire fangs, blood dripping from mouth, dramatic lighting, by greg rutkowski, night sky, stars, full moon"
+    },
+    {
+      "name": "Lady in the Ring",
+      "prompt": "Lady in the ring + beautiful eyes, beautiful face + symmetry face + border and embellishments inspiried by alphonse mucha, fractals in the background, galaxy + baroque, gothic, surreal + highly detailed, intricate complexity, epic composition, magical atmosphere + masterpiece, award winning + trending on artstation ,(intricate detail), (super detailed), 8k hdr, high detailed, soft cinematic lighting, dramatic atmosphere, atmospheric perspective,torch lighting,ray tracing,starry universe background"
+    },
+    {
+      "name": "Graffiti",
+      "prompt": "graffiti style young women blue eyes black hair highly detailed . street art, vibrant, urban, detailed, tag, mural , neon ambiance, abstract black oil, gear mecha, detailed acrylic, grunge, intricate complexity, rendered in unreal engine, photorealistic"
+    },
+    {
+      "name": "Nemesis",
+      "prompt": "Fantasy creature morphing from nemesis, diamond skin, sapphire hair, ice eyes, intricate detail, fantasy, blackmoon dreamlike, the fifth dimension theme in a whirlwind of glowing blended sparks and flashlights, perfect proportions, divine proportion, concept art, unrealistic digital painting by Artificial Nightmares, wlop, artgerm, soft global light, soft focus, smooth, 32 k resolution, Gerald Brom Macro photography, hyper detailed, trending on artstation, sharp focus, studio photo, intricate details, highly detailed"
+    },
+    {
+      "name": "Villian",
+      "prompt": "Cinderella villain, pinup scifi, gloomy steampunk, dark undertones, madness city on background, Illustration, painting, fine art, 32K, rim lighting, artificial lighting, very detailed, realistic, fine art, deep colors. beautiful painting by Jeremy Mann, Carne Griffiths, Robert Oxley, Rich, artstation, hyperrealism painting concept art of detailed character design matte painting"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What do you do with my photos after training?",
+      "a": "We educate our AI model using input images, generate avatars, and subsequently remove both the avatars and models from our servers and GPU APIs within a span of 2 days. Be cautious of alternative applications, as they retain data indefinitely and have the capability to create images featuring your facial likeness. Certain applications are even connected to foreign administrations."
+    },
+    {
+      "q": "Why is generating AI Avatars not free?",
+      "a": "Training AI is a resource-intensive process, incurring substantial costs when focused on a single subject. However, we absorb these expenses within our pricing structure. If you come across any companies offering lower prices or free services, bear in mind that these providers generate revenue by selling your data. In contrast, our policy refrains from such practices."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "The price tag is simple: each avatar costs you 20 credit ~ $0.02. You pay per each avatar you created, no subscription needed."
+    },
+    {
+      "q": "What type of photos should I upload?",
+      "a": "Our suggestion is to capture a collection of 10 close-up shots. Diversity is important, so ensure a range of facial expressions, settings, backdrops, and angles. Also, try looking away from the camera in some shots. Please avoid images in which you are wearing sunglasses, mask or accessories that challenge our AI to recognize your facial details."
+    },
+    {
+      "q": "What photo formats do you accept?",
+      "a": "We support JPG, PNG but not AVIF or GIF."
+    },
+    {
+      "q": "How long does it take?",
+      "a": "Our advanced technology is pretty fast compared to other competitors. It takes about 8 minutes to generate a model based on your uploaded photos. Then you can use that model to generate avatars which is about 30 seconds per run."
+    },
+    {
+      "q": "Is payment secured?",
+      "a": "Yes, we use PayPal and cryptocurrency for payment. We do not store any of your credit card information."
+    },
+    {
+      "q": "Are my photos secured?",
+      "a": "We only use your photos to create an AI character. Your data privacy and security are our top priorities."
+    },
+    {
+      "q": "Can I use my photos anywhere?",
+      "a": "Certainly, you have the freedom to utilize your photos in any manner you deem fit. This encompasses using them on your social media platforms, your website, your business cards, and more. Additionally, you can employ these photos for personal purposes, like on your dating profile, and so forth."
+    },
+    {
+      "q": "How can I request for support?",
+      "a": "You can contact us via live chat or directly mail to hello@cavatar.io"
+    },
+    {
+      "q": "Is Cavatar suitable for businesses and brands?",
+      "a": "Yes, Cavatar's diverse styles make it an ideal tool for businesses and brands to create custom avatars for branding, marketing, and engagement purposes."
+    },
+    {
+      "q": "How do I stay updated about Cavatar's latest development?",
+      "a": "Keep an eye on our official website and social media channels for news, updates, and announcements about Cavatar's ongoing progress and upcoming features."
+    },
+    {
+      "q": "Who builds this app?",
+      "a": "Cavatar is an AI-based product developed by Coming Joint Stock Company."
+    }
+  ],
+  "showcases": [
+    {
+      "image": "/showcases-images/1.jpeg",
+      "prompt": "colorful, surrealism, dreamlike imagery, melting clocks, distorted reality, eccentric details, unexpected combinations. dreamlike scenes, unexpected combinations, fantastical imagery, surreal clothing, otherworldly backgrounds, ethereal lighting, dreamy quality."
+    },
+    {
+      "image": "/showcases-images/2.jpeg",
+      "prompt": "Jackson Pollock style, Action painting, splatters and drips, chaotic energy, abstract expressionism, unconventional techniques, colorful, smooth, fine face, perfect face"
+    },
+    {
+      "image": "/showcases-images/3.jpeg",
+      "prompt": "Rembrandt van Rijn style, Chiaroscuro, dramatic lighting, realistic portraiture, Baroque art, chiaroscuro, the theatrical employment of light and shadow, muted color, painting"
+    },
+    {
+      "image": "/showcases-images/4.jpeg",
+      "prompt": "Art by Picasso, oil painting, Cubist abstraction, fragmented forms, geometric shapes, multiple perspectives, blue period, African influences, distorted figures, modern art, colorful."
+    },
+    {
+      "image": "/showcases-images/5.jpeg",
+      "prompt": "20s costume, Monet styles, Claude Monet, art by Claude Monet, Soft brushstrokes, light and color play, outdoor scenes, water lilies, haystacks, impressionism, natural lighting, flower and water, hyper details, painting, oil painting"
+    },
+    {
+      "image": "/showcases-images/6.jpeg",
+      "prompt": "Van Gogh art, drawn by Van Gogh, Bold brushwork, swirling textures, vibrant colors, impasto technique, expressive lines, starry night, sunflowers, post-impressionism, oil painting, high details"
+    },
+    {
+      "image": "/showcases-images/7.jpeg",
+      "prompt": "masterpiece, best quality, 1girl, cowboy shot, long hair, hair ornament, idol clothes, pink dress, bare shoulders, sleeveless, wrist cuffs, detached sleeves, idol master, earrings, black choker, concert background, fine face, perfect face, sharp cut, hyper details, HD, 64K,"
+    },
+    {
+      "image": "/showcases-images/8.jpeg",
+      "prompt": " clothing, with a damp and steamy highly detailed spaceship corridor in the background, sci-fi, flickering halogen lamps, muted colors, high dynamic range, aggressive pose, sultry, perfect face, detailed face, perfect body, alien tattoos, smudge, oil greased skin, complex details, highly detailed body, highly detailed skin, highly detailed face, reflective textures, wet skin, dripping water, The Alien film franchise, photorealistic, masterpiece, hyperrealism, analog style, 8K UHD, RAW, octan render, concept art, professionally color graded, muted LUT, HR Giger, Hans Ruedi Giger, by Aaron Horkey and Jeremy Mann"
+    },
+    {
+      "image": "/showcases-images/9.jpeg",
+      "prompt": "(masterpiece:1.4, best quality), (intricate details), unity 8k wallpaper, ultra detailed, intricate details, super complex details,  girl, (perfect detailed face, detailed eyes, white dress), robot, (giant mecha, red and black armor, blue eyes), starry sky, skyline, Mecha, <lora:Mecha:0.7> <lora:3DMM_V12:0.3>"
+    },
+    {
+      "image": "/showcases-images/10.jpeg",
+      "prompt": "Shadowy intrigue, black and white cinematography, trench coats, fedoras, rainy streets, femme fatales, moody lighting, cigarette smoke, private detectives, moral ambiguity, crime and deception, gritty urban settings, hardboiled dialogue."
+    },
+    {
+      "image": "/showcases-images/11.jpeg",
+      "prompt": "by Brandon Woelfel ,((Acid colors dust particles, 64K, expressive brush strokes, deep yellow explosions, cosmic energy)), (a cyberpunk armored girl), Thriftcore, Surgeon, highly detailed, Swirling Zinc, full of color, RTX, 4K., Dusty, appearance, details, detailed, intricated"
+    },
+    {
+      "image": "/showcases-images/12.jpeg",
+      "prompt": "dark horror fantasy, “beautiful princess with full lips”, jewelry, black colors, pink highlights, 80s & 90s anime style, Ghibli old Japanese anime, castlevania anime style,"
+    },
+    {
+      "image": "/showcases-images/1.jpeg",
+      "prompt": "colorful, surrealism, dreamlike imagery, melting clocks, distorted reality, eccentric details, unexpected combinations. dreamlike scenes, unexpected combinations, fantastical imagery, surreal clothing, otherworldly backgrounds, ethereal lighting, dreamy quality."
+    },
+    {
+      "image": "/showcases-images/2.jpeg",
+      "prompt": "Jackson Pollock style, Action painting, splatters and drips, chaotic energy, abstract expressionism, unconventional techniques, colorful, smooth, fine face, perfect face"
+    },
+    {
+      "image": "/showcases-images/3.jpeg",
+      "prompt": "Rembrandt van Rijn style, Chiaroscuro, dramatic lighting, realistic portraiture, Baroque art, chiaroscuro, the theatrical employment of light and shadow, muted color, painting"
+    },
+    {
+      "image": "/showcases-images/4.jpeg",
+      "prompt": "Art by Picasso, oil painting, Cubist abstraction, fragmented forms, geometric shapes, multiple perspectives, blue period, African influences, distorted figures, modern art, colorful."
+    },
+    {
+      "image": "/showcases-images/5.jpeg",
+      "prompt": "20s costume, Monet styles, Claude Monet, art by Claude Monet, Soft brushstrokes, light and color play, outdoor scenes, water lilies, haystacks, impressionism, natural lighting, flower and water, hyper details, painting, oil painting"
+    },
+    {
+      "image": "/showcases-images/6.jpeg",
+      "prompt": "Van Gogh art, drawn by Van Gogh, Bold brushwork, swirling textures, vibrant colors, impasto technique, expressive lines, starry night, sunflowers, post-impressionism, oil painting, high details"
+    },
+    {
+      "image": "/showcases-images/7.jpeg",
+      "prompt": "masterpiece, best quality, 1girl, cowboy shot, long hair, hair ornament, idol clothes, pink dress, bare shoulders, sleeveless, wrist cuffs, detached sleeves, idol master, earrings, black choker, concert background, fine face, perfect face, sharp cut, hyper details, HD, 64K,"
+    },
+    {
+      "image": "/showcases-images/8.jpeg",
+      "prompt": " clothing, with a damp and steamy highly detailed spaceship corridor in the background, sci-fi, flickering halogen lamps, muted colors, high dynamic range, aggressive pose, sultry, perfect face, detailed face, perfect body, alien tattoos, smudge, oil greased skin, complex details, highly detailed body, highly detailed skin, highly detailed face, reflective textures, wet skin, dripping water, The Alien film franchise, photorealistic, masterpiece, hyperrealism, analog style, 8K UHD, RAW, octan render, concept art, professionally color graded, muted LUT, HR Giger, Hans Ruedi Giger, by Aaron Horkey and Jeremy Mann"
+    },
+    {
+      "image": "/showcases-images/9.jpeg",
+      "prompt": "(masterpiece:1.4, best quality), (intricate details), unity 8k wallpaper, ultra detailed, intricate details, super complex details,  girl, (perfect detailed face, detailed eyes, white dress), robot, (giant mecha, red and black armor, blue eyes), starry sky, skyline, Mecha, <lora:Mecha:0.7> <lora:3DMM_V12:0.3>"
+    },
+    {
+      "image": "/showcases-images/10.jpeg",
+      "prompt": "Shadowy intrigue, black and white cinematography, trench coats, fedoras, rainy streets, femme fatales, moody lighting, cigarette smoke, private detectives, moral ambiguity, crime and deception, gritty urban settings, hardboiled dialogue."
+    },
+    {
+      "image": "/showcases-images/11.jpeg",
+      "prompt": "by Brandon Woelfel ,((Acid colors dust particles, 64K, expressive brush strokes, deep yellow explosions, cosmic energy)), (a cyberpunk armored girl), Thriftcore, Surgeon, highly detailed, Swirling Zinc, full of color, RTX, 4K., Dusty, appearance, details, detailed, intricated"
+    },
+    {
+      "image": "/showcases-images/12.jpeg",
+      "prompt": "dark horror fantasy, “beautiful princess with full lips”, jewelry, black colors, pink highlights, 80s & 90s anime style, Ghibli old Japanese anime, castlevania anime style,"
+    },
+    {
+      "image": "/showcases-images/1.jpeg",
+      "prompt": "colorful, surrealism, dreamlike imagery, melting clocks, distorted reality, eccentric details, unexpected combinations. dreamlike scenes, unexpected combinations, fantastical imagery, surreal clothing, otherworldly backgrounds, ethereal lighting, dreamy quality."
+    },
+    {
+      "image": "/showcases-images/2.jpeg",
+      "prompt": "Jackson Pollock style, Action painting, splatters and drips, chaotic energy, abstract expressionism, unconventional techniques, colorful, smooth, fine face, perfect face"
+    },
+    {
+      "image": "/showcases-images/3.jpeg",
+      "prompt": "Rembrandt van Rijn style, Chiaroscuro, dramatic lighting, realistic portraiture, Baroque art, chiaroscuro, the theatrical employment of light and shadow, muted color, painting"
+    },
+    {
+      "image": "/showcases-images/4.jpeg",
+      "prompt": "Art by Picasso, oil painting, Cubist abstraction, fragmented forms, geometric shapes, multiple perspectives, blue period, African influences, distorted figures, modern art, colorful."
+    },
+    {
+      "image": "/showcases-images/5.jpeg",
+      "prompt": "20s costume, Monet styles, Claude Monet, art by Claude Monet, Soft brushstrokes, light and color play, outdoor scenes, water lilies, haystacks, impressionism, natural lighting, flower and water, hyper details, painting, oil painting"
+    },
+    {
+      "image": "/showcases-images/6.jpeg",
+      "prompt": "Van Gogh art, drawn by Van Gogh, Bold brushwork, swirling textures, vibrant colors, impasto technique, expressive lines, starry night, sunflowers, post-impressionism, oil painting, high details"
+    },
+    {
+      "image": "/showcases-images/7.jpeg",
+      "prompt": "masterpiece, best quality, 1girl, cowboy shot, long hair, hair ornament, idol clothes, pink dress, bare shoulders, sleeveless, wrist cuffs, detached sleeves, idol master, earrings, black choker, concert background, fine face, perfect face, sharp cut, hyper details, HD, 64K,"
+    },
+    {
+      "image": "/showcases-images/8.jpeg",
+      "prompt": " clothing, with a damp and steamy highly detailed spaceship corridor in the background, sci-fi, flickering halogen lamps, muted colors, high dynamic range, aggressive pose, sultry, perfect face, detailed face, perfect body, alien tattoos, smudge, oil greased skin, complex details, highly detailed body, highly detailed skin, highly detailed face, reflective textures, wet skin, dripping water, The Alien film franchise, photorealistic, masterpiece, hyperrealism, analog style, 8K UHD, RAW, octan render, concept art, professionally color graded, muted LUT, HR Giger, Hans Ruedi Giger, by Aaron Horkey and Jeremy Mann"
+    },
+    {
+      "image": "/showcases-images/9.jpeg",
+      "prompt": "(masterpiece:1.4, best quality), (intricate details), unity 8k wallpaper, ultra detailed, intricate details, super complex details,  girl, (perfect detailed face, detailed eyes, white dress), robot, (giant mecha, red and black armor, blue eyes), starry sky, skyline, Mecha, <lora:Mecha:0.7> <lora:3DMM_V12:0.3>"
+    },
+    {
+      "image": "/showcases-images/10.jpeg",
+      "prompt": "Shadowy intrigue, black and white cinematography, trench coats, fedoras, rainy streets, femme fatales, moody lighting, cigarette smoke, private detectives, moral ambiguity, crime and deception, gritty urban settings, hardboiled dialogue."
+    },
+    {
+      "image": "/showcases-images/11.jpeg",
+      "prompt": "by Brandon Woelfel ,((Acid colors dust particles, 64K, expressive brush strokes, deep yellow explosions, cosmic energy)), (a cyberpunk armored girl), Thriftcore, Surgeon, highly detailed, Swirling Zinc, full of color, RTX, 4K., Dusty, appearance, details, detailed, intricated"
+    },
+    {
+      "image": "/showcases-images/12.jpeg",
+      "prompt": "dark horror fantasy, “beautiful princess with full lips”, jewelry, black colors, pink highlights, 80s & 90s anime style, Ghibli old Japanese anime, castlevania anime style,"
+    }
+  ],
+  "blog": [
+    {
+      "title": "What are AI Avatars and its usage?",
+      "slug": "what-are-ai-avatars",
+      "excerpt": "You've likely encountered them making a significant impact on the internet: those eye-catching, incredibly realistic avatars that bear an uncanny resemblance to someone's actual selfies",
+      "image": "/blog-images/thumb1.jpeg",
+      "release_date": "September 9, 2023"
+    },
+    {
+      "title": "The AI Avatar Trend: Crafting Digital Alter Egos",
+      "slug": "the-ai-avatar-trend",
+      "excerpt": "In a digital landscape dominated by visual content and virtual interactions, the emergence of AI avatars has heralded a revolutionary trend that is transforming the way we perceive and present ourselves online",
+      "image": "/blog-images/thumb2.jpeg",
+      "release_date": "September 14, 2023"
+    },
+    {
+      "title": "The AI Avatar Revolution: Transforming How We Engage Online",
+      "slug": "the-ai-avatar-revolution",
+      "excerpt": "In the ever-evolving landscape of digital communication, AI avatars have emerged as a dynamic trend that is redefining the way we interact, express ourselves, and engage with the online world",
+      "image": "/blog-images/thumb3.jpeg",
+      "release_date": "September 16, 2023"
+    },
+    {
+      "title": "AI Art Generator: Redefining Creativity in the Digital Age",
+      "slug": "ai-art-generator-redefining-creativity-in-the-digital-age",
+      "excerpt": "Unlock your creativity with AI art generators - LensaAI, Loopsie, and Cavatar. Discover how these cutting-edge tools are revolutionizing art creation and providing limitless artistic potential",
+      "image": "/blog-images/ai-art.png",
+      "release_date": "October 9, 2023"
+    },
+    {
+      "title": "AI Ethical Issues in the Era of Technology",
+      "slug": "ai-ethical-issues-in-the-era-of-technology",
+      "excerpt": "Explore the ethical challenges posed by Artificial Intelligence (AI) in the modern era of technology and discover how to address key issues. ",
+      "image": "/blog-images/ai-ethical-issues.png",
+      "release_date": "October 14, 2023"
+    },
+    {
+      "title": "AI’s Creative Potential: Innovation Across Industries",
+      "slug": "ai-creative-potential-innovation-across-industries",
+      "excerpt": "This article explores how AI's creative potential is revolutionizing the art, design, technology, and more.",
+      "image": "/blog-images/ai-creative-potential-innovation-across-industries.png",
+      "release_date": "October 19, 2023"
+    },
+    {
+      "title": "Demystifying Deep Learning: Power of Artificial Intelligence",
+      "slug": "demystifying-deep-learning-power-of-artificial-intelligence",
+      "excerpt": "Deep learning is a subset of machine learning that mimics the human brain to analyze and make predictions from data",
+      "image": "/blog-images/demystifying-deep-learning-power-of-artificial-intelligence.png",
+      "release_date": "November 5, 2023"
+    },
+    {
+      "title": "How to write an effective AI Art prompt?",
+      "slug": "how-to-write-an-effective-ai-art-prompt",
+      "excerpt": "AI Art Prompt is the core component of Text-to-Image Model, an effective prompt can support artists in creating incredible AI Art.",
+      "image": "/blog-images/how-to-write-an-effective-ai-art-prompt.png",
+      "release_date": "November 9, 2023"
+    },
+    {
+      "title": "AI-driven Content Generation Platform: Stable Diffusion",
+      "slug": "ai-driven-content-generation-platform-stable-diffusion",
+      "excerpt": "Stable Diffusion not only transforms individual creative workflows but also drives the overall progress of AI-driven creativity.",
+      "image": "/blog-images/ai-driven-content-generation-platform-stable-diffusion.png",
+      "release_date": "December 21, 2023"
+    }
+  ]
+}
